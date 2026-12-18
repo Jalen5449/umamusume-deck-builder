@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uma Deck Builder</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Uma Deck Builder</h1>
+      <p class="muted" id="roster-note">Loading roster…</p>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab" role="tab" data-panel="panel-db" aria-selected="true">Card database</button>
+      <button class="tab" role="tab" data-panel="panel-deck" aria-selected="false">Deck builder</button>
+      <button class="tab" role="tab" data-panel="panel-collection" aria-selected="false">My collection</button>
+    </nav>
+  </header>
+
+  <main>
+    <p id="load-error" class="result error" hidden></p>
+
+    <!-- Database -->
+    <section id="panel-db" class="panel">
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Search by card or character" aria-label="Search cards">
+        <select id="filter-rarity" aria-label="Rarity"></select>
+        <select id="filter-type" aria-label="Type"></select>
+        <label class="check"><input id="filter-owned" type="checkbox"> Owned only</label>
+        <span id="db-count" class="muted"></span>
+      </div>
+      <div id="db-grid" class="grid"></div>
+    </section>
+
+    <!-- Deck -->
+    <section id="panel-deck" class="panel" hidden>
+      <div class="deck-head">
+        <h2>Your deck <span class="muted">(up to 6)</span></h2>
+        <button id="deck-clear" class="btn ghost" type="button">Clear deck</button>
+      </div>
+      <div id="deck-slots" class="slots"></div>
+
+      <div class="analysis">
+        <div>
+          <h3>Cards by type</h3>
+          <div id="type-summary" class="pills"></div>
+          <p id="deck-power" class="muted small"></p>
+          <p id="deck-notes" class="muted small"></p>
+        </div>
+        <div>
+          <h3>Buffs</h3>
+          <ul id="buffs" class="effects"></ul>
+        </div>
+        <div>
+          <h3>Debuffs</h3>
+          <ul id="debuffs" class="effects"></ul>
+        </div>
+      </div>
+      <p class="muted small">Buffs and debuffs use simplified rules in <code>js/rules.js</code>. Adjust them to match your game version.</p>
+    </section>
+
+    <!-- Collection -->
+    <section id="panel-collection" class="panel" hidden>
+      <h2>My collection</h2>
+      <p>Upload a JSON file listing the cards you own. The cards you own will be marked across the site. Your upload stays in this browser and is not sent anywhere.</p>
+
+      <div class="upload">
+        <label class="btn" for="upload">Upload collection JSON</label>
+        <input id="upload" type="file" accept=".json,application/json" hidden>
+        <button id="collection-template" class="btn ghost" type="button">Download template</button>
+        <button id="collection-export" class="btn ghost" type="button">Export my collection</button>
+        <button id="collection-clear" class="btn ghost" type="button">Clear collection</button>
+      </div>
+      <p id="upload-result" class="result" role="status"></p>
+      <pre id="upload-unmatched" class="unmatched"></pre>
+
+      <h3>Format</h3>
+      <p class="small">Any of these work:</p>
+      <pre class="code">{ "owned": [
+  { "title": "Beyond This Shining Moment", "character": "Silence Suzuka" },
+  { "title": "Tracen Academy", "character": "Manhattan Cafe" }
+] }</pre>
+      <p class="small">A plain array of those objects works too, and so does an array of card IDs from <code>data/cards.json</code>.</p>
+
+      <p id="collection-count" class="muted"></p>
+      <div id="collection-types" class="pills"></div>
+    </section>
+  </main>
+
+  <script src="js/rules.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

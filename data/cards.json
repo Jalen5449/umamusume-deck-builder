@@ -1,0 +1,3066 @@
+{
+  "version": 1,
+  "source": "umamusu.wiki (Global)",
+  "cards": [
+    {
+      "id": "ssr-speed-beyond-this-shining-moment-silence-suzuka",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Beyond This Shining Moment",
+      "character": "Silence Suzuka",
+      "name": "Beyond This Shining Moment · Silence Suzuka",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-dream-big-tokai-teio",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Dream Big!",
+      "character": "Tokai Teio",
+      "name": "Dream Big! · Tokai Teio",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-run-my-way-gold-city",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Run(my)way",
+      "character": "Gold City",
+      "name": "Run(my)way · Gold City",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-eat-fast-yum-fast-sakura-bakushin-o",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Eat Fast! Yum Fast!",
+      "character": "Sakura Bakushin O",
+      "name": "Eat Fast! Yum Fast! · Sakura Bakushin O",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-even-the-littlest-bud-nishino-flower",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Even the Littlest Bud",
+      "character": "Nishino Flower",
+      "name": "Even the Littlest Bud · Nishino Flower",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-double-carrot-punch-biko-pegasus",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Double Carrot Punch!",
+      "character": "Biko Pegasus",
+      "name": "Double Carrot Punch! · Biko Pegasus",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-the-setting-sun-and-rising-stars-special-week",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "The Setting Sun and Rising Stars",
+      "character": "Special Week",
+      "name": "The Setting Sun and Rising Stars · Special Week",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-turbo-booooost-twin-turbo",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Turbo Booooost!",
+      "character": "Twin Turbo",
+      "name": "Turbo Booooost! · Twin Turbo",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-fire-at-my-heels-kitasan-black",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Fire at My Heels",
+      "character": "Kitasan Black",
+      "name": "Fire at My Heels · Kitasan Black",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-princess-bride-kawakami-princess",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Princess Bride",
+      "character": "Kawakami Princess",
+      "name": "Princess Bride · Kawakami Princess",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-two-pieces-narita-brian",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Two Pieces",
+      "character": "Narita Brian",
+      "name": "Two Pieces · Narita Brian",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-it-s-all-mine-sweep-tosho",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "It's All Mine!",
+      "character": "Sweep Tosho",
+      "name": "It's All Mine! · Sweep Tosho",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-hands-up-crook-taiki-shuttle",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Hands Up, Crook!",
+      "character": "Taiki Shuttle",
+      "name": "Hands Up, Crook! · Taiki Shuttle",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-that-time-i-became-the-strongest-gold-ship",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "That Time I Became the Strongest",
+      "character": "Gold Ship",
+      "name": "That Time I Became the Strongest · Gold Ship",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-magical-heroine-zenno-rob-roy",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Magical Heroine",
+      "character": "Zenno Rob Roy",
+      "name": "Magical Heroine · Zenno Rob Roy",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-party-formation-mayano-top-gun",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Party Formation",
+      "character": "Mayano Top Gun",
+      "name": "Party Formation · Mayano Top Gun",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-searching-for-unseen-sights-silence-suzuka",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Searching for Unseen Sights",
+      "character": "Silence Suzuka",
+      "name": "Searching for Unseen Sights · Silence Suzuka",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-touching-sleeves-is-good-luck-matikanefukukitaru",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Touching Sleeves Is Good Luck! ♪",
+      "character": "Matikanefukukitaru",
+      "name": "Touching Sleeves Is Good Luck! ♪ · Matikanefukukitaru",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-my-way-tosen-jordan",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "My Way",
+      "character": "Tosen Jordan",
+      "name": "My Way · Tosen Jordan",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-peachy-silhouette-narita-top-road",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Peachy Silhouette",
+      "character": "Narita Top Road",
+      "name": "Peachy Silhouette · Narita Top Road",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-mag-c-number-air-shakur",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Mag!c Number",
+      "character": "Air Shakur",
+      "name": "Mag!c Number · Air Shakur",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-cheer-that-changed-the-world-seeking-the-pearl",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Cheer that Changed the World",
+      "character": "Seeking the Pearl",
+      "name": "Cheer that Changed the World · Seeking the Pearl",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-q-0-agnes-tachyon",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Q≠0",
+      "character": "Agnes Tachyon",
+      "name": "Q≠0 · Agnes Tachyon",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-sentimental-flare-maruzensky",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Sentimental Flare ♪",
+      "character": "Maruzensky",
+      "name": "Sentimental Flare ♪ · Maruzensky",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-sunlit-angel-daitaku-helios",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Sunlit Angel ♪",
+      "character": "Daitaku Helios",
+      "name": "Sunlit Angel ♪ · Daitaku Helios",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-hopeful-petals-dancing-in-the-night-mejiro-ardan",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Hopeful Petals Dancing in the Night",
+      "character": "Mejiro Ardan",
+      "name": "Hopeful Petals Dancing in the Night · Mejiro Ardan",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-u-me-mihono-bourbon",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "U & Me",
+      "character": "Mihono Bourbon",
+      "name": "U & Me · Mihono Bourbon",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-danke-schon-eishin-flash",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Danke Schön",
+      "character": "Eishin Flash",
+      "name": "Danke Schön · Eishin Flash",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-marvelouschocolate-show-marvelous-sunday",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Marvelous☆Chocolate Show",
+      "character": "Marvelous Sunday",
+      "name": "Marvelous☆Chocolate Show · Marvelous Sunday",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-the-frontier-jungle-pocket",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "The frontier",
+      "character": "Jungle Pocket",
+      "name": "The frontier · Jungle Pocket",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-seaside-bloom-air-groove",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Seaside Bloom",
+      "character": "Air Groove",
+      "name": "Seaside Bloom · Air Groove",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-hello-my-clover-fine-motion",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Hello my clover",
+      "character": "Fine Motion",
+      "name": "Hello my clover · Fine Motion",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-balliamo-gentildonna",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Balliamo?",
+      "character": "Gentildonna",
+      "name": "Balliamo? · Gentildonna",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-devilish-whispers-still-in-love",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Devilish Whispers",
+      "character": "Still in Love",
+      "name": "Devilish Whispers · Still in Love",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-operation-escort-symboli-kris-s",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Operation: Escort",
+      "character": "Symboli Kris S",
+      "name": "Operation: Escort · Symboli Kris S",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-unveiled-dream-rhein-kraft",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Unveiled Dream",
+      "character": "Rhein Kraft",
+      "name": "Unveiled Dream · Rhein Kraft",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-zirkus-der-traume-eishin-flash",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Zirkus der Träume",
+      "character": "Eishin Flash",
+      "name": "Zirkus der Träume · Eishin Flash",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-let-s-go-together-victoire-pisa",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "Let's Go Together!",
+      "character": "Victoire Pisa",
+      "name": "Let's Go Together! · Victoire Pisa",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-as-if-guided-efforia",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "As if Guided",
+      "character": "Efforia",
+      "name": "As if Guided · Efforia",
+      "stats": null
+    },
+    {
+      "id": "ssr-speed-silent-night-log-air-shakur",
+      "rarity": "SSR",
+      "type": "Speed",
+      "title": "silent night.log",
+      "character": "Air Shakur",
+      "name": "silent night.log · Air Shakur",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-breakaway-battleship-gold-ship",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Breakaway Battleship",
+      "character": "Gold Ship",
+      "name": "Breakaway Battleship · Gold Ship",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-foolproof-plan-seiun-sky",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Foolproof Plan",
+      "character": "Seiun Sky",
+      "name": "Foolproof Plan · Seiun Sky",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-split-the-sky-white-lightning-tamamo-cross",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Split the Sky, White Lightning!",
+      "character": "Tamamo Cross",
+      "name": "Split the Sky, White Lightning! · Tamamo Cross",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-piece-of-mind-super-creek",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Piece of Mind",
+      "character": "Super Creek",
+      "name": "Piece of Mind · Super Creek",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-your-team-ace-mejiro-mcqueen",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Your Team Ace",
+      "character": "Mejiro McQueen",
+      "name": "Your Team Ace · Mejiro McQueen",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-showered-in-joy-rice-shower",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Showered in Joy",
+      "character": "Rice Shower",
+      "name": "Showered in Joy · Rice Shower",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-the-will-to-overtake-satono-diamond",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "The Will to Overtake",
+      "character": "Satono Diamond",
+      "name": "The Will to Overtake · Satono Diamond",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-peak-sakura-season-sakura-chiyono-o",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Peak Sakura Season",
+      "character": "Sakura Chiyono O",
+      "name": "Peak Sakura Season · Sakura Chiyono O",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-43-8-1-nakayama-festa",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "43, 8, 1",
+      "character": "Nakayama Festa",
+      "name": "43, 8, 1 · Nakayama Festa",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-full-blown-tantrum-winning-ticket",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Full-Blown Tantrum",
+      "character": "Winning Ticket",
+      "name": "Full-Blown Tantrum · Winning Ticket",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-fugue-of-fortune-mihono-bourbon",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Fugue of Fortune",
+      "character": "Mihono Bourbon",
+      "name": "Fugue of Fortune · Mihono Bourbon",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-winning-dream-silence-suzuka",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Winning Dream",
+      "character": "Silence Suzuka",
+      "name": "Winning Dream · Silence Suzuka",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-the-whistling-arrow-s-taunt-narita-brian",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "The Whistling Arrow's Taunt",
+      "character": "Narita Brian",
+      "name": "The Whistling Arrow's Taunt · Narita Brian",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-my-solo-spun-in-spiraling-runs-manhattan-cafe",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "My Solo Spun in Spiraling Runs",
+      "character": "Manhattan Cafe",
+      "name": "My Solo Spun in Spiraling Runs · Manhattan Cafe",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-leaping-into-the-unknown-meisho-doto",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Leaping into the Unknown",
+      "character": "Meisho Doto",
+      "name": "Leaping into the Unknown · Meisho Doto",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-little-by-little-mejiro-bright",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Little by Little",
+      "character": "Mejiro Bright",
+      "name": "Little by Little · Mejiro Bright",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-enchainement-symboli-rudolf",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Enchaînement",
+      "character": "Symboli Rudolf",
+      "name": "Enchaînement · Symboli Rudolf",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-rhodonite-and-the-dreamstone-zenno-rob-roy",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "\"Rhodonite and the Dreamstone\"",
+      "character": "Zenno Rob Roy",
+      "name": "\"Rhodonite and the Dreamstone\" · Zenno Rob Roy",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-it-s-on-the-house-manhattan-cafe",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "It's on the House",
+      "character": "Manhattan Cafe",
+      "name": "It's on the House · Manhattan Cafe",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-uchronia-architect-biwa-hayahide",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Uchronia Architect",
+      "character": "Biwa Hayahide",
+      "name": "Uchronia Architect · Biwa Hayahide",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-moonlit-devil-mejiro-palmer",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Moonlit Devil ♪",
+      "character": "Mejiro Palmer",
+      "name": "Moonlit Devil ♪ · Mejiro Palmer",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-a-win-foreshadowed-symboli-kris-s",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "A Win Foreshadowed",
+      "character": "Symboli Kris S",
+      "name": "A Win Foreshadowed · Symboli Kris S",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-don-t-stop-anymore-sakura-laurel",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Don't Stop Anymore!",
+      "character": "Sakura Laurel",
+      "name": "Don't Stop Anymore! · Sakura Laurel",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-outrunning-misfortune-special-week",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Outrunning Misfortune",
+      "character": "Special Week",
+      "name": "Outrunning Misfortune · Special Week",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-preciousmoments-admire-vega",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Precious☆Moments",
+      "character": "Admire Vega",
+      "name": "Precious☆Moments · Admire Vega",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-over-the-ocean-cheval-grand",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Over the Ocean",
+      "character": "Cheval Grand",
+      "name": "Over the Ocean · Cheval Grand",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-cocoon-air-shakur",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Cocoon",
+      "character": "Air Shakur",
+      "name": "Cocoon · Air Shakur",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-tranquillo-duramente",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Tranquillo",
+      "character": "Duramente",
+      "name": "Tranquillo · Duramente",
+      "stats": null
+    },
+    {
+      "id": "ssr-stamina-rulership-endless-game-rulership",
+      "rarity": "SSR",
+      "type": "Stamina",
+      "title": "Rulership (Endless Game)",
+      "character": "Rulership",
+      "name": "Rulership (Endless Game) · Rulership",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-wild-rider-vodka",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Wild Rider",
+      "character": "Vodka",
+      "name": "Wild Rider · Vodka",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-champion-s-passion-el-condor-pasa",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Champion's Passion",
+      "character": "El Condor Pasa",
+      "name": "Champion's Passion · El Condor Pasa",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-my-umadol-way-smart-falcon",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "My Umadol Way! ☆",
+      "character": "Smart Falcon",
+      "name": "My Umadol Way! ☆ · Smart Falcon",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-get-lots-of-hugs-for-me-oguri-cap",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Get Lots of Hugs for Me",
+      "character": "Oguri Cap",
+      "name": "Get Lots of Hugs for Me · Oguri Cap",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-fiery-discipline-yaeno-muteki",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Fiery Discipline",
+      "character": "Yaeno Muteki",
+      "name": "Fiery Discipline · Yaeno Muteki",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-dreams-do-come-true-winning-ticket",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Dreams Do Come True!",
+      "character": "Winning Ticket",
+      "name": "Dreams Do Come True! · Winning Ticket",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-happiness-just-around-the-bend-rice-shower",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Happiness Just around the Bend",
+      "character": "Rice Shower",
+      "name": "Happiness Just around the Bend · Rice Shower",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-head-on-fight-bamboo-memory",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Head-on Fight!",
+      "character": "Bamboo Memory",
+      "name": "Head-on Fight! · Bamboo Memory",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-minivacation-daiwa-scarlet",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Mini☆Vacation",
+      "character": "Daiwa Scarlet",
+      "name": "Mini☆Vacation · Daiwa Scarlet",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-tonight-we-waltz-king-halo",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Tonight, We Waltz",
+      "character": "King Halo",
+      "name": "Tonight, We Waltz · King Halo",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-regal-racers-tokai-teio",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Regal Racers",
+      "character": "Tokai Teio",
+      "name": "Regal Racers · Tokai Teio",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-beware-halloween-night-tamamo-cross",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Beware! Halloween Night!",
+      "character": "Tamamo Cross",
+      "name": "Beware! Halloween Night! · Tamamo Cross",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-make-some-noise-daitaku-helios",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Make! Some! NOISE",
+      "character": "Daitaku Helios",
+      "name": "Make! Some! NOISE · Daitaku Helios",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-dazzling-day-in-the-snow-marvelous-sunday",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Dazzling Day in the Snow",
+      "character": "Marvelous Sunday",
+      "name": "Dazzling Day in the Snow · Marvelous Sunday",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-lucky-star-in-the-sky-admire-vega",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Lucky Star in the Sky",
+      "character": "Admire Vega",
+      "name": "Lucky Star in the Sky · Admire Vega",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-a-fan-s-joy-agnes-digital",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "A Fan's Joy",
+      "character": "Agnes Digital",
+      "name": "A Fan's Joy · Agnes Digital",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-number-1-outfit-daiwa-scarlet",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Number 1 Outfit",
+      "character": "Daiwa Scarlet",
+      "name": "Number 1 Outfit · Daiwa Scarlet",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-go-goprincess-kawakami-princess",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Go Go☆Princess!",
+      "character": "Kawakami Princess",
+      "name": "Go Go☆Princess! · Kawakami Princess",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-sunny-passion-haru-urara",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Sunny Passion ♪",
+      "character": "Haru Urara",
+      "name": "Sunny Passion ♪ · Haru Urara",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-tailwind-to-my-goals-air-groove",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Tailwind to My Goals",
+      "character": "Air Groove",
+      "name": "Tailwind to My Goals · Air Groove",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-ah-such-majesty-daiichi-ruby",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Ah, Such Majesty",
+      "character": "Daiichi Ruby",
+      "name": "Ah, Such Majesty · Daiichi Ruby",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-glad-tidings-narita-brian",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Glad Tidings",
+      "character": "Narita Brian",
+      "name": "Glad Tidings · Narita Brian",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-from-icy-blues-to-verdant-hues-grass-wonder",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "From Icy Blues to Verdant Hues",
+      "character": "Grass Wonder",
+      "name": "From Icy Blues to Verdant Hues · Grass Wonder",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-transform-garcon-form-biko-pegasus",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Transform! Garçon Form!",
+      "character": "Biko Pegasus",
+      "name": "Transform! Garçon Form! · Biko Pegasus",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-welcome-to-umayuru-tanino-gimlet",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Welcome to Umayuru",
+      "character": "Tanino Gimlet",
+      "name": "Welcome to Umayuru · Tanino Gimlet",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-chill-chill-night-mayano-top-gun",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Chill chill night*",
+      "character": "Mayano Top Gun",
+      "name": "Chill chill night* · Mayano Top Gun",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-burning-bamboo-memory",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Burning!!",
+      "character": "Bamboo Memory",
+      "name": "Burning!! · Bamboo Memory",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-knock-em-down-espoir-city",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "KNOCK 'EM DOWN!",
+      "character": "Espoir City",
+      "name": "KNOCK 'EM DOWN! · Espoir City",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-coolcrazy-buddy-symboli-kris-s",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "COOL⇔CRAZY/Buddy",
+      "character": "Symboli Kris S",
+      "name": "COOL⇔CRAZY/Buddy · Symboli Kris S",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-luz-de-ensueno-buena-vista",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Luz de ensueño",
+      "character": "Buena Vista",
+      "name": "Luz de ensueño · Buena Vista",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-ballroom-tempest-vodka",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Ballroom Tempest",
+      "character": "Vodka",
+      "name": "Ballroom Tempest · Vodka",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-smile-ever-after-gran-alegria",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Smile Ever After",
+      "character": "Gran Alegria",
+      "name": "Smile Ever After · Gran Alegria",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-new-tales-await-gran-alegria",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "NEW TALES AWAIT",
+      "character": "Gran Alegria",
+      "name": "NEW TALES AWAIT · Gran Alegria",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-all-out-brilliance-tosen-jordan",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "All-Out Brilliance",
+      "character": "Tosen Jordan",
+      "name": "All-Out Brilliance · Tosen Jordan",
+      "stats": null
+    },
+    {
+      "id": "ssr-power-time-of-departure-mayano-top-gun",
+      "rarity": "SSR",
+      "type": "Power",
+      "title": "Time of Departure",
+      "character": "Mayano Top Gun",
+      "name": "Time of Departure · Mayano Top Gun",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-the-brightest-star-in-japan-special-week",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "The Brightest Star in Japan!",
+      "character": "Special Week",
+      "name": "The Brightest Star in Japan! · Special Week",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-fairest-fleur-grass-wonder",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Fairest Fleur",
+      "character": "Grass Wonder",
+      "name": "Fairest Fleur · Grass Wonder",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-watch-my-star-fly-ines-fujin",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Watch My Star Fly!",
+      "character": "Ines Fujin",
+      "name": "Watch My Star Fly! · Ines Fujin",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-bnwinner-winning-ticket",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "BNWinner!",
+      "character": "Winning Ticket",
+      "name": "BNWinner! · Winning Ticket",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-urara-s-day-off-haru-urara",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Urara's Day Off!",
+      "character": "Haru Urara",
+      "name": "Urara's Day Off! · Haru Urara",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-go-ahead-and-laugh-mejiro-palmer",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Go Ahead and Laugh",
+      "character": "Mejiro Palmer",
+      "name": "Go Ahead and Laugh · Mejiro Palmer",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-just-keep-going-matikanetannhauser",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Just Keep Going",
+      "character": "Matikanetannhauser",
+      "name": "Just Keep Going · Matikanetannhauser",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-who-wants-the-first-bite-hishi-akebono",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Who Wants the First Bite?",
+      "character": "Hishi Akebono",
+      "name": "Who Wants the First Bite? · Hishi Akebono",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-winning-pitch-mejiro-ryan",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Winning Pitch",
+      "character": "Mejiro Ryan",
+      "name": "Winning Pitch · Mejiro Ryan",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-constellation-of-stars-twin-turbo",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Constellation of Stars",
+      "character": "Twin Turbo",
+      "name": "Constellation of Stars · Twin Turbo",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-warm-heart-soft-steps-ikuno-dictus",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Warm Heart, Soft Steps",
+      "character": "Ikuno Dictus",
+      "name": "Warm Heart, Soft Steps · Ikuno Dictus",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-dancing-light-into-the-night-yukino-bijin",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Dancing Light into the Night",
+      "character": "Yukino Bijin",
+      "name": "Dancing Light into the Night · Yukino Bijin",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-super-sonic-flower-power-sakura-bakushin-o",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Super! Sonic! Flower Power!",
+      "character": "Sakura Bakushin O",
+      "name": "Super! Sonic! Flower Power! · Sakura Bakushin O",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-a-more-marvelous-world-marvelous-sunday",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "A MORE MARVELOUS WORLD! ☆",
+      "character": "Marvelous Sunday",
+      "name": "A MORE MARVELOUS WORLD! ☆ · Marvelous Sunday",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-make-these-feelings-reach-you-bamboo-memory",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Make These Feelings Reach You!",
+      "character": "Bamboo Memory",
+      "name": "Make These Feelings Reach You! · Bamboo Memory",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-twinkle-in-your-eyes-el-condor-pasa",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Twinkle in Your Eyes ∞",
+      "character": "El Condor Pasa",
+      "name": "Twinkle in Your Eyes ∞ · El Condor Pasa",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-take-hold-of-our-dreams-special-week",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Take Hold of Our Dreams!",
+      "character": "Special Week",
+      "name": "Take Hold of Our Dreams! · Special Week",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-a-good-heart-blossoms-to-its-fullest-sakura-chiyono-o",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "A Good Heart Blossoms to Its Fullest",
+      "character": "Sakura Chiyono O",
+      "name": "A Good Heart Blossoms to Its Fullest · Sakura Chiyono O",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-tt-ignition-twin-turbo",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "TT Ignition!",
+      "character": "Twin Turbo",
+      "name": "TT Ignition! · Twin Turbo",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-onwards-demon-queen-lackeys-shinko-windy",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Onwards, Demon Queen Lackeys!",
+      "character": "Shinko Windy",
+      "name": "Onwards, Demon Queen Lackeys! · Shinko Windy",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-pious-flame-heavens-scorcher-yaeno-muteki",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Pious Flame, Heavens Scorcher",
+      "character": "Yaeno Muteki",
+      "name": "Pious Flame, Heavens Scorcher · Yaeno Muteki",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-to-you-k-s-miracle",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "To You",
+      "character": "K.S.Miracle",
+      "name": "To You · K.S.Miracle",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-unyielding-resolve-symboli-kris-s",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Unyielding resolve",
+      "character": "Symboli Kris S",
+      "name": "Unyielding resolve · Symboli Kris S",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-something-blue-daiwa-scarlet",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Something Blue",
+      "character": "Daiwa Scarlet",
+      "name": "Something Blue · Daiwa Scarlet",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-blast-off-blast-onepiece",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Blast Off!",
+      "character": "Blast Onepiece",
+      "name": "Blast Off! · Blast Onepiece",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-cutest-in-ur-curren-chan",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Cutest in Ur ♡",
+      "character": "Curren Chan",
+      "name": "Cutest in Ur ♡ · Curren Chan",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-my-beloved-scenery-silence-suzuka",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "My Beloved Scenery",
+      "character": "Silence Suzuka",
+      "name": "My Beloved Scenery · Silence Suzuka",
+      "stats": null
+    },
+    {
+      "id": "ssr-guts-inseparable-daiichi-ruby",
+      "rarity": "SSR",
+      "type": "Guts",
+      "title": "Inseparable",
+      "character": "Daiichi Ruby",
+      "name": "Inseparable · Daiichi Ruby",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-wave-of-gratitude-fine-motion",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Wave of Gratitude",
+      "character": "Fine Motion",
+      "name": "Wave of Gratitude · Fine Motion",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-7-more-centimeters-air-shakur",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "7 More Centimeters",
+      "character": "Air Shakur",
+      "name": "7 More Centimeters · Air Shakur",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-hometown-cheers-yukino-bijin",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Hometown Cheers",
+      "character": "Yukino Bijin",
+      "name": "Hometown Cheers · Yukino Bijin",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-my-thoughts-my-desires-mejiro-dober",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "My Thoughts, My Desires",
+      "character": "Mejiro Dober",
+      "name": "My Thoughts, My Desires · Mejiro Dober",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-daring-to-dream-nice-nature",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Daring to Dream",
+      "character": "Nice Nature",
+      "name": "Daring to Dream · Nice Nature",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-paint-the-sky-red-seiun-sky",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Paint the Sky Red",
+      "character": "Seiun Sky",
+      "name": "Paint the Sky Red · Seiun Sky",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-our-resounding-steps-biwa-hayahide",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Our Resounding Steps",
+      "character": "Biwa Hayahide",
+      "name": "Our Resounding Steps · Biwa Hayahide",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-the-ghost-finds-halloween-magic-mihono-bourbon",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "The Ghost Finds Halloween Magic",
+      "character": "Mihono Bourbon",
+      "name": "The Ghost Finds Halloween Magic · Mihono Bourbon",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-cutie-pie-with-shining-eyes-curren-chan",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Cutie Pie with Shining Eyes",
+      "character": "Curren Chan",
+      "name": "Cutie Pie with Shining Eyes · Curren Chan",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-strict-shopper-narita-taishin",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Strict Shopper",
+      "character": "Narita Taishin",
+      "name": "Strict Shopper · Narita Taishin",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-little-cupcakes-big-emotions-nishino-flower",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Little Cupcakes, Big Emotions",
+      "character": "Nishino Flower",
+      "name": "Little Cupcakes, Big Emotions · Nishino Flower",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-special-dreamers-satono-diamond",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "SPECIAL DREAMERS!!",
+      "character": "Satono Diamond",
+      "name": "SPECIAL DREAMERS!! · Satono Diamond",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-escorte-etoile-sirius-symboli",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Escorte Étoile",
+      "character": "Sirius Symboli",
+      "name": "Escorte Étoile · Sirius Symboli",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-dear-mr-c-b-mr-c-b",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Dear Mr. C.B.",
+      "character": "Mr. C.B.",
+      "name": "Dear Mr. C.B. · Mr. C.B.",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-day-i-dreamed-of-rice-shower",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Day I Dreamed Of",
+      "character": "Rice Shower",
+      "name": "Day I Dreamed Of · Rice Shower",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-machitanadventure-matikanetannhauser",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Machitan☆Adventure",
+      "character": "Matikanetannhauser",
+      "name": "Machitan☆Adventure · Matikanetannhauser",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-trusting-the-dice-nakayama-festa",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Trusting the Dice",
+      "character": "Nakayama Festa",
+      "name": "Trusting the Dice · Nakayama Festa",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-teio-oo-oo-tokai-teio",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Teio-Oo-Oo!!!",
+      "character": "Tokai Teio",
+      "name": "Teio-Oo-Oo!!! · Tokai Teio",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-are-you-merry-air-groove",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Are you merry?",
+      "character": "Air Groove",
+      "name": "Are you merry? · Air Groove",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-capricious-excellence-sweep-tosho",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Capricious Excellence",
+      "character": "Sweep Tosho",
+      "name": "Capricious Excellence · Sweep Tosho",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-fondente-smile-hishi-akebono",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Fondente Smile",
+      "character": "Hishi Akebono",
+      "name": "Fondente Smile · Hishi Akebono",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-radiant-mejiro-ramonu",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Radiant",
+      "character": "Mejiro Ramonu",
+      "name": "Radiant · Mejiro Ramonu",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-run-forth-dash-on-ever-forward-oguri-cap",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Run Forth! Dash On! Ever Forward!",
+      "character": "Oguri Cap",
+      "name": "Run Forth! Dash On! Ever Forward! · Oguri Cap",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-all-alba-vincero-t-m-opera-o",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "All'alba vincerò!",
+      "character": "T.M. Opera O",
+      "name": "All'alba vincerò! · T.M. Opera O",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-take-them-down-narita-taishin",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Take Them Down!",
+      "character": "Narita Taishin",
+      "name": "Take Them Down! · Narita Taishin",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-luckysummertime-copano-rickey",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Lucky☆Summertime",
+      "character": "Copano Rickey",
+      "name": "Lucky☆Summertime · Copano Rickey",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-rewarding-job-symboli-kris-s",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Rewarding Job",
+      "character": "Symboli Kris S",
+      "name": "Rewarding Job · Symboli Kris S",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-innovator-forever-young",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Innovator",
+      "character": "Forever Young",
+      "name": "Innovator · Forever Young",
+      "stats": null
+    },
+    {
+      "id": "ssr-wit-blooming-buds-daring-heart",
+      "rarity": "SSR",
+      "type": "Wit",
+      "title": "Blooming Buds",
+      "character": "Daring Heart",
+      "name": "Blooming Buds · Daring Heart",
+      "stats": null
+    },
+    {
+      "id": "ssr-pal-tracen-reception-tazuna-hayakawa",
+      "rarity": "SSR",
+      "type": "Pal",
+      "title": "Tracen Reception",
+      "character": "Tazuna Hayakawa",
+      "name": "Tracen Reception · Tazuna Hayakawa",
+      "stats": null
+    },
+    {
+      "id": "ssr-pal-planned-perfection-kashimoto-riko",
+      "rarity": "SSR",
+      "type": "Pal",
+      "title": "Planned Perfection",
+      "character": "Kashimoto Riko",
+      "name": "Planned Perfection · Kashimoto Riko",
+      "stats": null
+    },
+    {
+      "id": "ssr-pal-from-the-ground-up-light-hello",
+      "rarity": "SSR",
+      "type": "Pal",
+      "title": "From the Ground Up",
+      "character": "Light Hello",
+      "name": "From the Ground Up · Light Hello",
+      "stats": null
+    },
+    {
+      "id": "ssr-pal-this-might-sting-anshinzawa-sasami",
+      "rarity": "SSR",
+      "type": "Pal",
+      "title": "This Might Sting!",
+      "character": "Anshinzawa Sasami",
+      "name": "This Might Sting! · Anshinzawa Sasami",
+      "stats": null
+    },
+    {
+      "id": "ssr-pal-american-dream-casino-drive",
+      "rarity": "SSR",
+      "type": "Pal",
+      "title": "American Dream",
+      "character": "Casino Drive",
+      "name": "American Dream · Casino Drive",
+      "stats": null
+    },
+    {
+      "id": "sr-speed-5-00-a-m-right-on-schedule-eishin-flash",
+      "rarity": "SR",
+      "type": "Speed",
+      "title": "5:00 a.m.—Right on Schedule",
+      "character": "Eishin Flash",
+      "name": "5:00 a.m.—Right on Schedule · Eishin Flash",
+      "stats": null
+    },
+    {
+      "id": "sr-speed-poolside-high-tides-narita-taishin",
+      "rarity": "SR",
+      "type": "Speed",
+      "title": "Poolside High Tides",
+      "character": "Narita Taishin",
+      "name": "Poolside High Tides · Narita Taishin",
+      "stats": null
+    },
+    {
+      "id": "sr-speed-first-rate-plan-king-halo",
+      "rarity": "SR",
+      "type": "Speed",
+      "title": "First-Rate Plan",
+      "character": "King Halo",
+      "name": "First-Rate Plan · King Halo",
+      "stats": null
+    },
+    {
+      "id": "sr-speed-lamplit-training-of-a-witch-to-be-sweep-tosho",
+      "rarity": "SR",
+      "type": "Speed",
+      "title": "Lamplit Training of a Witch-to-Be",
+      "character": "Sweep Tosho",
+      "name": "Lamplit Training of a Witch-to-Be · Sweep Tosho",
+      "stats": null
+    },
+    {
+      "id": "sr-speed-warning-gate-shinko-windy",
+      "rarity": "SR",
+      "type": "Speed",
+      "title": "///WARNING GATE///",
+      "character": "Shinko Windy",
+      "name": "///WARNING GATE/// · Shinko Windy",
+      "stats": null
+    },
+    {
+      "id": "sr-speed-mud-caked-companero-el-condor-pasa",
+      "rarity": "SR",
+      "type": "Speed",
+      "title": "Mud-Caked Compañero",
+      "character": "El Condor Pasa",
+      "name": "Mud-Caked Compañero · El Condor Pasa",
+      "stats": null
+    },
+    {
+      "id": "sr-speed-an-annoying-supervisor-vodka",
+      "rarity": "SR",
+      "type": "Speed",
+      "title": "An Annoying Supervisor",
+      "character": "Vodka",
+      "name": "An Annoying Supervisor · Vodka",
+      "stats": null
+    },
+    {
+      "id": "sr-speed-cozy-cute-memory-curren-chan",
+      "rarity": "SR",
+      "type": "Speed",
+      "title": "Cozy Cute Memory ♪",
+      "character": "Curren Chan",
+      "name": "Cozy Cute Memory ♪ · Curren Chan",
+      "stats": null
+    },
+    {
+      "id": "sr-speed-a-clip-to-keep-your-heart-warm-aston-machan",
+      "rarity": "SR",
+      "type": "Speed",
+      "title": "A Clip to Keep Your Heart Warm",
+      "character": "Aston Machan",
+      "name": "A Clip to Keep Your Heart Warm · Aston Machan",
+      "stats": null
+    },
+    {
+      "id": "sr-speed-dead-end-blocking-the-path-jungle-pocket",
+      "rarity": "SR",
+      "type": "Speed",
+      "title": "Dead End: Blocking the Path",
+      "character": "Jungle Pocket",
+      "name": "Dead End: Blocking the Path · Jungle Pocket",
+      "stats": null
+    },
+    {
+      "id": "sr-speed-summer-evening-shower-silence-suzuka",
+      "rarity": "SR",
+      "type": "Speed",
+      "title": "Summer Evening Shower",
+      "character": "Silence Suzuka",
+      "name": "Summer Evening Shower · Silence Suzuka",
+      "stats": null
+    },
+    {
+      "id": "sr-speed-time-flies-tosen-jordan",
+      "rarity": "SR",
+      "type": "Speed",
+      "title": "Time flies",
+      "character": "Tosen Jordan",
+      "name": "Time flies · Tosen Jordan",
+      "stats": null
+    },
+    {
+      "id": "sr-stamina-cute-cute-mayano-top-gun",
+      "rarity": "SR",
+      "type": "Stamina",
+      "title": "Cute + Cute = ?",
+      "character": "Mayano Top Gun",
+      "name": "Cute + Cute = ? · Mayano Top Gun",
+      "stats": null
+    },
+    {
+      "id": "sr-stamina-my-solo-drawn-to-raindrop-drums-manhattan-cafe",
+      "rarity": "SR",
+      "type": "Stamina",
+      "title": "My Solo Drawn to Raindrop Drums",
+      "character": "Manhattan Cafe",
+      "name": "My Solo Drawn to Raindrop Drums · Manhattan Cafe",
+      "stats": null
+    },
+    {
+      "id": "sr-stamina-the-perfect-book-for-you-zenno-rob-roy",
+      "rarity": "SR",
+      "type": "Stamina",
+      "title": "The Perfect Book for You",
+      "character": "Zenno Rob Roy",
+      "name": "The Perfect Book for You · Zenno Rob Roy",
+      "stats": null
+    },
+    {
+      "id": "sr-stamina-turf-as-nails-tosen-jordan",
+      "rarity": "SR",
+      "type": "Stamina",
+      "title": "Turf as Nails",
+      "character": "Tosen Jordan",
+      "name": "Turf as Nails · Tosen Jordan",
+      "stats": null
+    },
+    {
+      "id": "sr-stamina-hot-hearts-and-cool-drinks-mejiro-ryan",
+      "rarity": "SR",
+      "type": "Stamina",
+      "title": "Hot Hearts and Cool Drinks",
+      "character": "Mejiro Ryan",
+      "name": "Hot Hearts and Cool Drinks · Mejiro Ryan",
+      "stats": null
+    },
+    {
+      "id": "sr-stamina-step-smile-wink-tokai-teio",
+      "rarity": "SR",
+      "type": "Stamina",
+      "title": "Step! Smile! Wink!",
+      "character": "Tokai Teio",
+      "name": "Step! Smile! Wink! · Tokai Teio",
+      "stats": null
+    },
+    {
+      "id": "sr-stamina-mighty-fotografia-t-m-opera-o",
+      "rarity": "SR",
+      "type": "Stamina",
+      "title": "Mighty Fotografia",
+      "character": "T.M. Opera O",
+      "name": "Mighty Fotografia · T.M. Opera O",
+      "stats": null
+    },
+    {
+      "id": "sr-stamina-your-laugh-after-school-symboli-rudolf",
+      "rarity": "SR",
+      "type": "Stamina",
+      "title": "Your Laugh After School",
+      "character": "Symboli Rudolf",
+      "name": "Your Laugh After School · Symboli Rudolf",
+      "stats": null
+    },
+    {
+      "id": "sr-stamina-golshi-s-house-specialty-gold-ship",
+      "rarity": "SR",
+      "type": "Stamina",
+      "title": "Golshi's House Specialty",
+      "character": "Gold Ship",
+      "name": "Golshi's House Specialty · Gold Ship",
+      "stats": null
+    },
+    {
+      "id": "sr-power-reach-the-top-hishi-amazon",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "Reach the Top!",
+      "character": "Hishi Amazon",
+      "name": "Reach the Top! · Hishi Amazon",
+      "stats": null
+    },
+    {
+      "id": "sr-power-digital-s-recharge-station-agnes-digital",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "Digital's Recharge Station",
+      "character": "Agnes Digital",
+      "name": "Digital's Recharge Station · Agnes Digital",
+      "stats": null
+    },
+    {
+      "id": "sr-power-trial-initiation-biwa-hayahide",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "Trial Initiation",
+      "character": "Biwa Hayahide",
+      "name": "Trial Initiation · Biwa Hayahide",
+      "stats": null
+    },
+    {
+      "id": "sr-power-pal-assisted-training-mihono-bourbon",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "Pal-Assisted Training",
+      "character": "Mihono Bourbon",
+      "name": "Pal-Assisted Training · Mihono Bourbon",
+      "stats": null
+    },
+    {
+      "id": "sr-power-on-and-off-the-court-mejiro-ryan",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "On and Off the Court",
+      "character": "Mejiro Ryan",
+      "name": "On and Off the Court · Mejiro Ryan",
+      "stats": null
+    },
+    {
+      "id": "sr-power-let-s-get-this-party-lit-daitaku-helios",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "Let's Get This Party Lit!",
+      "character": "Daitaku Helios",
+      "name": "Let's Get This Party Lit! · Daitaku Helios",
+      "stats": null
+    },
+    {
+      "id": "sr-power-lifting-your-spirits-nishino-flower",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "Lifting Your Spirits",
+      "character": "Nishino Flower",
+      "name": "Lifting Your Spirits · Nishino Flower",
+      "stats": null
+    },
+    {
+      "id": "sr-power-laughing-through-the-mud-inari-one",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "Laughing through the Mud",
+      "character": "Inari One",
+      "name": "Laughing through the Mud · Inari One",
+      "stats": null
+    },
+    {
+      "id": "sr-power-grma-ramen-fine-motion",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "Grma, Ramen ♪",
+      "character": "Fine Motion",
+      "name": "Grma, Ramen ♪ · Fine Motion",
+      "stats": null
+    },
+    {
+      "id": "sr-power-the-perfect-morning-greeting-sakura-bakushin-o",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "The Perfect Morning Greeting!",
+      "character": "Sakura Bakushin O",
+      "name": "The Perfect Morning Greeting! · Sakura Bakushin O",
+      "stats": null
+    },
+    {
+      "id": "sr-power-at-the-end-of-the-day-special-week",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "At the End of the Day",
+      "character": "Special Week",
+      "name": "At the End of the Day · Special Week",
+      "stats": null
+    },
+    {
+      "id": "sr-power-stop-prez-narita-top-road",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "Stop, Prez!",
+      "character": "Narita Top Road",
+      "name": "Stop, Prez! · Narita Top Road",
+      "stats": null
+    },
+    {
+      "id": "sr-power-ah-wonderful-saccharinity-agnes-tachyon",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "Ah, Wonderful Saccharinity",
+      "character": "Agnes Tachyon",
+      "name": "Ah, Wonderful Saccharinity · Agnes Tachyon",
+      "stats": null
+    },
+    {
+      "id": "sr-power-try-a-sweet-swim-ring-hishi-akebono",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "Try a Sweet Swim Ring",
+      "character": "Hishi Akebono",
+      "name": "Try a Sweet Swim Ring · Hishi Akebono",
+      "stats": null
+    },
+    {
+      "id": "sr-power-the-splendid-aftertaste-of-good-tea-grass-wonder",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "The Splendid Aftertaste of Good Tea",
+      "character": "Grass Wonder",
+      "name": "The Splendid Aftertaste of Good Tea · Grass Wonder",
+      "stats": null
+    },
+    {
+      "id": "sr-power-daring-music-daring-heart",
+      "rarity": "SR",
+      "type": "Power",
+      "title": "Daring Music",
+      "character": "Daring Heart",
+      "name": "Daring Music · Daring Heart",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-nothing-escapes-the-vice-prez-air-groove",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "Nothing Escapes the Vice Prez",
+      "character": "Air Groove",
+      "name": "Nothing Escapes the Vice Prez · Air Groove",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-city-girl-101-yukino-bijin",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "City Girl 101",
+      "character": "Yukino Bijin",
+      "name": "City Girl 101 · Yukino Bijin",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-fighting-for-fortune-meisho-doto",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "Fighting for Fortune",
+      "character": "Meisho Doto",
+      "name": "Fighting for Fortune · Meisho Doto",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-it-s-just-water-nice-nature",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "It's Just Water",
+      "character": "Nice Nature",
+      "name": "It's Just Water · Nice Nature",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-now-dat-s-what-i-call-grilled-squid-tamamo-cross",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "Now Dat's What I Call Grilled Squid!",
+      "character": "Tamamo Cross",
+      "name": "Now Dat's What I Call Grilled Squid! · Tamamo Cross",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-the-world-s-my-oyster-seeking-the-pearl",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "The World's My Oyster",
+      "character": "Seeking the Pearl",
+      "name": "The World's My Oyster · Seeking the Pearl",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-the-brightest-star-shines-on-sirius-symboli",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "The Brightest Star Shines On",
+      "character": "Sirius Symboli",
+      "name": "The Brightest Star Shines On · Sirius Symboli",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-aim-for-the-brightest-admire-vega",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "Aim for the Brightest",
+      "character": "Admire Vega",
+      "name": "Aim for the Brightest · Admire Vega",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-almost-an-umadol-smart-falcon",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "Almost... an Umadol?! ♡",
+      "character": "Smart Falcon",
+      "name": "Almost... an Umadol?! ♡ · Smart Falcon",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-i-love-you-dear-food-oguri-cap",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "I Love You... Dear Food",
+      "character": "Oguri Cap",
+      "name": "I Love You... Dear Food · Oguri Cap",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-the-3rd-miracle-k-s-miracle",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "The 3rd MIRACLE",
+      "character": "K.S.Miracle",
+      "name": "The 3rd MIRACLE · K.S.Miracle",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-go-go-tsuyoshi-tsurumaru-tsuyoshi",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "Go, Go! Tsuyoshi!",
+      "character": "Tsurumaru Tsuyoshi",
+      "name": "Go, Go! Tsuyoshi! · Tsurumaru Tsuyoshi",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-gentle-and-sleek-mejiro-dober",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "Gentle and Sleek",
+      "character": "Mejiro Dober",
+      "name": "Gentle and Sleek · Mejiro Dober",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-gods-of-luck-are-early-to-rise-copano-rickey",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "Gods of Luck Are Early to Rise",
+      "character": "Copano Rickey",
+      "name": "Gods of Luck Are Early to Rise · Copano Rickey",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-cheers-tap-dance-city",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "Cheers!",
+      "character": "Tap Dance City",
+      "name": "Cheers! · Tap Dance City",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-fervent-yearning-red-desire",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "Fervent Yearning",
+      "character": "Red Desire",
+      "name": "Fervent Yearning · Red Desire",
+      "stats": null
+    },
+    {
+      "id": "sr-guts-sushi-go-round-taiki-shuttle",
+      "rarity": "SR",
+      "type": "Guts",
+      "title": "Sushi-Go-Round!",
+      "character": "Taiki Shuttle",
+      "name": "Sushi-Go-Round! · Taiki Shuttle",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-well-look-who-s-home-fuji-kiseki",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "Well, Look Who's Home",
+      "character": "Fuji Kiseki",
+      "name": "Well, Look Who's Home · Fuji Kiseki",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-nothing-hard-work-can-t-solve-daiwa-scarlet",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "Nothing Hard Work Can't Solve!",
+      "character": "Daiwa Scarlet",
+      "name": "Nothing Hard Work Can't Solve! · Daiwa Scarlet",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-experimental-studies-on-subject-a-agnes-tachyon",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "Experimental Studies on Subject A",
+      "character": "Agnes Tachyon",
+      "name": "Experimental Studies on Subject A · Agnes Tachyon",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-a-marvelous-plan-marvelous-sunday",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "A Marvelous ☆ Plan",
+      "character": "Marvelous Sunday",
+      "name": "A Marvelous ☆ Plan · Marvelous Sunday",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-fate-s-forecast-matikanefukukitaru",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "Fate's Forecast",
+      "character": "Matikanefukukitaru",
+      "name": "Fate's Forecast · Matikanefukukitaru",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-ignore-the-stares-mejiro-dober",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "Ignore the Stares",
+      "character": "Mejiro Dober",
+      "name": "Ignore the Stares · Mejiro Dober",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-never-skip-warm-ups-ikuno-dictus",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "Never Skip Warm-Ups",
+      "character": "Ikuno Dictus",
+      "name": "Never Skip Warm-Ups · Ikuno Dictus",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-messing-around-nice-nature",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "Messing Around",
+      "character": "Nice Nature",
+      "name": "Messing Around · Nice Nature",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-you-earned-it-ines-fujin",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "You Earned It!",
+      "character": "Ines Fujin",
+      "name": "You Earned It! · Ines Fujin",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-my-heart-will-go-on-mejiro-ardan",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "My Heart Will Go On",
+      "character": "Mejiro Ardan",
+      "name": "My Heart Will Go On · Mejiro Ardan",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-reckless-witch-training-sweep-tosho",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "Reckless Witch Training",
+      "character": "Sweep Tosho",
+      "name": "Reckless Witch Training · Sweep Tosho",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-going-for-gold-gold-city",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "Going for Gold",
+      "character": "Gold City",
+      "name": "Going for Gold · Gold City",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-bobbing-with-the-waves-seiun-sky",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "Bobbing with the Waves",
+      "character": "Seiun Sky",
+      "name": "Bobbing with the Waves · Seiun Sky",
+      "stats": null
+    },
+    {
+      "id": "sr-wit-one-bomb-drive-maruzensky",
+      "rarity": "SR",
+      "type": "Wit",
+      "title": "One Bomb Drive ♪",
+      "character": "Maruzensky",
+      "name": "One Bomb Drive ♪ · Maruzensky",
+      "stats": null
+    },
+    {
+      "id": "sr-pal-trainers-teamwork-kiryuin-aoi",
+      "rarity": "SR",
+      "type": "Pal",
+      "title": "Trainers' Teamwork",
+      "character": "Kiryuin Aoi",
+      "name": "Trainers' Teamwork · Kiryuin Aoi",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-manhattan-cafe",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Manhattan Cafe",
+      "name": "Tracen Academy · Manhattan Cafe",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-satono-diamond",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Satono Diamond",
+      "name": "Tracen Academy · Satono Diamond",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-zenno-rob-roy",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Zenno Rob Roy",
+      "name": "Tracen Academy · Zenno Rob Roy",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-sakura-chiyono-o",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Sakura Chiyono O",
+      "name": "Tracen Academy · Sakura Chiyono O",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-nakayama-festa",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Nakayama Festa",
+      "name": "Tracen Academy · Nakayama Festa",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-tosen-jordan",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Tosen Jordan",
+      "name": "Tracen Academy · Tosen Jordan",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-mejiro-bright",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Mejiro Bright",
+      "name": "Tracen Academy · Mejiro Bright",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-symboli-kris-s",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Symboli Kris S",
+      "name": "Tracen Academy · Symboli Kris S",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-sakura-laurel",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Sakura Laurel",
+      "name": "Tracen Academy · Sakura Laurel",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-hokko-tarumae",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Hokko Tarumae",
+      "name": "Tracen Academy · Hokko Tarumae",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-sounds-of-earth",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Sounds of Earth",
+      "name": "Tracen Academy · Sounds of Earth",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-cheval-grand",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Cheval Grand",
+      "name": "Tracen Academy · Cheval Grand",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-hishi-miracle",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Hishi Miracle",
+      "name": "Tracen Academy · Hishi Miracle",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-curren-bouquetd-or",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Curren Bouquetd'or",
+      "name": "Tracen Academy · Curren Bouquetd'or",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-fenomeno",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Fenomeno",
+      "name": "Tracen Academy · Fenomeno",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-kiseki",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Kiseki",
+      "name": "Tracen Academy · Kiseki",
+      "stats": null
+    },
+    {
+      "id": "r-stamina-tracen-academy-rulership",
+      "rarity": "R",
+      "type": "Stamina",
+      "title": "Tracen Academy",
+      "character": "Rulership",
+      "name": "Tracen Academy · Rulership",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-oguri-cap",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Oguri Cap",
+      "name": "Tracen Academy · Oguri Cap",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-vodka",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Vodka",
+      "name": "Tracen Academy · Vodka",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-el-condor-pasa",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "El Condor Pasa",
+      "name": "Tracen Academy · El Condor Pasa",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-hishi-amazon",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Hishi Amazon",
+      "name": "Tracen Academy · Hishi Amazon",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-agnes-digital",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Agnes Digital",
+      "name": "Tracen Academy · Agnes Digital",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-biwa-hayahide",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Biwa Hayahide",
+      "name": "Tracen Academy · Biwa Hayahide",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-mihono-bourbon",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Mihono Bourbon",
+      "name": "Tracen Academy · Mihono Bourbon",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-mejiro-ryan",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Mejiro Ryan",
+      "name": "Tracen Academy · Mejiro Ryan",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-smart-falcon",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Smart Falcon",
+      "name": "Tracen Academy · Smart Falcon",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-daitaku-helios",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Daitaku Helios",
+      "name": "Tracen Academy · Daitaku Helios",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-yaeno-muteki",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Yaeno Muteki",
+      "name": "Tracen Academy · Yaeno Muteki",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-bamboo-memory",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Bamboo Memory",
+      "name": "Tracen Academy · Bamboo Memory",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-inari-one",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Inari One",
+      "name": "Tracen Academy · Inari One",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-admire-vega",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Admire Vega",
+      "name": "Tracen Academy · Admire Vega",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-daiichi-ruby",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Daiichi Ruby",
+      "name": "Tracen Academy · Daiichi Ruby",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-tanino-gimlet",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Tanino Gimlet",
+      "name": "Tracen Academy · Tanino Gimlet",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-wonder-acute",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Wonder Acute",
+      "name": "Tracen Academy · Wonder Acute",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-royce-and-royce",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Royce and Royce",
+      "name": "Tracen Academy · Royce and Royce",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-espoir-city",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Espoir City",
+      "name": "Tracen Academy · Espoir City",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-daring-heart",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Daring Heart",
+      "name": "Tracen Academy · Daring Heart",
+      "stats": null
+    },
+    {
+      "id": "r-power-tracen-academy-gran-alegria",
+      "rarity": "R",
+      "type": "Power",
+      "title": "Tracen Academy",
+      "character": "Gran Alegria",
+      "name": "Tracen Academy · Gran Alegria",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-special-week",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Special Week",
+      "name": "Tracen Academy · Special Week",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-grass-wonder",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Grass Wonder",
+      "name": "Tracen Academy · Grass Wonder",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-winning-ticket",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Winning Ticket",
+      "name": "Tracen Academy · Winning Ticket",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-haru-urara",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Haru Urara",
+      "name": "Tracen Academy · Haru Urara",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-air-groove",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Air Groove",
+      "name": "Tracen Academy · Air Groove",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-yukino-bijin",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Yukino Bijin",
+      "name": "Tracen Academy · Yukino Bijin",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-ines-fujin",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Ines Fujin",
+      "name": "Tracen Academy · Ines Fujin",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-meisho-doto",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Meisho Doto",
+      "name": "Tracen Academy · Meisho Doto",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-nice-nature",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Nice Nature",
+      "name": "Tracen Academy · Nice Nature",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-mejiro-palmer",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Mejiro Palmer",
+      "name": "Tracen Academy · Mejiro Palmer",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-matikanetannhauser",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Matikanetannhauser",
+      "name": "Tracen Academy · Matikanetannhauser",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-seeking-the-pearl",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Seeking the Pearl",
+      "name": "Tracen Academy · Seeking the Pearl",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-hishi-akebono",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Hishi Akebono",
+      "name": "Tracen Academy · Hishi Akebono",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-sirius-symboli",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Sirius Symboli",
+      "name": "Tracen Academy · Sirius Symboli",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-k-s-miracle",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "K.S.Miracle",
+      "name": "Tracen Academy · K.S.Miracle",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-tsurumaru-tsuyoshi",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Tsurumaru Tsuyoshi",
+      "name": "Tracen Academy · Tsurumaru Tsuyoshi",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-yamanin-zephyr",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Yamanin Zephyr",
+      "name": "Tracen Academy · Yamanin Zephyr",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-copano-rickey",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Copano Rickey",
+      "name": "Tracen Academy · Copano Rickey",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-tap-dance-city",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Tap Dance City",
+      "name": "Tracen Academy · Tap Dance City",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-verxina",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Verxina",
+      "name": "Tracen Academy · Verxina",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-vivlos",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Vivlos",
+      "name": "Tracen Academy · Vivlos",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-orfevre",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Orfevre",
+      "name": "Tracen Academy · Orfevre",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-rhein-kraft",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Rhein Kraft",
+      "name": "Tracen Academy · Rhein Kraft",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-blast-onepiece",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Blast Onepiece",
+      "name": "Tracen Academy · Blast Onepiece",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-no-reason",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "No Reason",
+      "name": "Tracen Academy · No Reason",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-buena-vista",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Buena Vista",
+      "name": "Tracen Academy · Buena Vista",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-transcend",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Transcend",
+      "name": "Tracen Academy · Transcend",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-stay-gold",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Stay Gold",
+      "name": "Tracen Academy · Stay Gold",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-red-desire",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Red Desire",
+      "name": "Tracen Academy · Red Desire",
+      "stats": null
+    },
+    {
+      "id": "r-guts-tracen-academy-samson-big",
+      "rarity": "R",
+      "type": "Guts",
+      "title": "Tracen Academy",
+      "character": "Samson Big",
+      "name": "Tracen Academy · Samson Big",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-symboli-rudolf",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Symboli Rudolf",
+      "name": "Tracen Academy · Symboli Rudolf",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-daiwa-scarlet",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Daiwa Scarlet",
+      "name": "Tracen Academy · Daiwa Scarlet",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-fine-motion",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Fine Motion",
+      "name": "Tracen Academy · Fine Motion",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-agnes-tachyon",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Agnes Tachyon",
+      "name": "Tracen Academy · Agnes Tachyon",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-air-shakur",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Air Shakur",
+      "name": "Tracen Academy · Air Shakur",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-marvelous-sunday",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Marvelous Sunday",
+      "name": "Tracen Academy · Marvelous Sunday",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-matikanefukukitaru",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Matikanefukukitaru",
+      "name": "Tracen Academy · Matikanefukukitaru",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-mejiro-dober",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Mejiro Dober",
+      "name": "Tracen Academy · Mejiro Dober",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-fuji-kiseki",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Fuji Kiseki",
+      "name": "Tracen Academy · Fuji Kiseki",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-ikuno-dictus",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Ikuno Dictus",
+      "name": "Tracen Academy · Ikuno Dictus",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-mejiro-ardan",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Mejiro Ardan",
+      "name": "Tracen Academy · Mejiro Ardan",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-curren-chan",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Curren Chan",
+      "name": "Tracen Academy · Curren Chan",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-mr-c-b",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Mr. C.B.",
+      "name": "Tracen Academy · Mr. C.B.",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-mejiro-ramonu",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Mejiro Ramonu",
+      "name": "Tracen Academy · Mejiro Ramonu",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-north-flight",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "North Flight",
+      "name": "Tracen Academy · North Flight",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-neo-universe",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Neo Universe",
+      "name": "Tracen Academy · Neo Universe",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-dantsu-flame",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Dantsu Flame",
+      "name": "Tracen Academy · Dantsu Flame",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-cesario",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Cesario",
+      "name": "Tracen Academy · Cesario",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-daring-tact",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Daring Tact",
+      "name": "Tracen Academy · Daring Tact",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-lucky-lilac",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Lucky Lilac",
+      "name": "Tracen Academy · Lucky Lilac",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-air-messiah",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Air Messiah",
+      "name": "Tracen Academy · Air Messiah",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-win-variation",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Win Variation",
+      "name": "Tracen Academy · Win Variation",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-chrono-genesis",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Chrono Genesis",
+      "name": "Tracen Academy · Chrono Genesis",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-durandal",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Durandal",
+      "name": "Tracen Academy · Durandal",
+      "stats": null
+    },
+    {
+      "id": "r-wit-tracen-academy-forever-young",
+      "rarity": "R",
+      "type": "Wit",
+      "title": "Tracen Academy",
+      "character": "Forever Young",
+      "name": "Tracen Academy · Forever Young",
+      "stats": null
+    },
+    {
+      "id": "r-pal-tracen-academy-tazuna-hayakawa",
+      "rarity": "R",
+      "type": "Pal",
+      "title": "Tracen Academy",
+      "character": "Tazuna Hayakawa",
+      "name": "Tracen Academy · Tazuna Hayakawa",
+      "stats": null
+    },
+    {
+      "id": "r-pal-tracen-academy-kiryuin-aoi",
+      "rarity": "R",
+      "type": "Pal",
+      "title": "Tracen Academy",
+      "character": "Kiryuin Aoi",
+      "name": "Tracen Academy · Kiryuin Aoi",
+      "stats": null
+    },
+    {
+      "id": "r-pal-tracen-academy-kashimoto-riko",
+      "rarity": "R",
+      "type": "Pal",
+      "title": "Tracen Academy",
+      "character": "Kashimoto Riko",
+      "name": "Tracen Academy · Kashimoto Riko",
+      "stats": null
+    },
+    {
+      "id": "r-pal-acupuncturist-anshinzawa-sasami",
+      "rarity": "R",
+      "type": "Pal",
+      "title": "Acupuncturist",
+      "character": "Anshinzawa Sasami",
+      "name": "Acupuncturist · Anshinzawa Sasami",
+      "stats": null
+    },
+    {
+      "id": "r-pal-event-producer-light-hello",
+      "rarity": "R",
+      "type": "Pal",
+      "title": "Event Producer",
+      "character": "Light Hello",
+      "name": "Event Producer · Light Hello",
+      "stats": null
+    },
+    {
+      "id": "r-pal-base-satake-mei",
+      "rarity": "R",
+      "type": "Pal",
+      "title": "",
+      "character": "Satake Mei",
+      "name": "Satake Mei",
+      "stats": null
+    },
+    {
+      "id": "r-pal-base-tsurugi-ryoka",
+      "rarity": "R",
+      "type": "Pal",
+      "title": "",
+      "character": "Tsurugi Ryoka",
+      "name": "Tsurugi Ryoka",
+      "stats": null
+    },
+    {
+      "id": "r-pal-tracen-academy-director-akikawa",
+      "rarity": "R",
+      "type": "Pal",
+      "title": "Tracen Academy",
+      "character": "Director Akikawa",
+      "name": "Tracen Academy · Director Akikawa",
+      "stats": null
+    },
+    {
+      "id": "r-pal-base-tucker-bryne",
+      "rarity": "R",
+      "type": "Pal",
+      "title": "",
+      "character": "Tucker Bryne",
+      "name": "Tucker Bryne",
+      "stats": null
+    },
+    {
+      "id": "r-pal-base-kiyoko-hoshina",
+      "rarity": "R",
+      "type": "Pal",
+      "title": "",
+      "character": "Kiyoko Hoshina",
+      "name": "Kiyoko Hoshina",
+      "stats": null
+    },
+    {
+      "id": "r-pal-base-casino-drive",
+      "rarity": "R",
+      "type": "Pal",
+      "title": "",
+      "character": "Casino Drive",
+      "name": "Casino Drive",
+      "stats": null
+    },
+    {
+      "id": "r-pal-base-azuma",
+      "rarity": "R",
+      "type": "Pal",
+      "title": "",
+      "character": "Azuma",
+      "name": "Azuma",
+      "stats": null
+    }
+  ]
+}

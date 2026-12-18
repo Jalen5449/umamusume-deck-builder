@@ -1,0 +1,345 @@
+# Global (English) support card roster.
+# Format: RARITY|TYPE|TITLE|CHARACTER
+# Source: umamusu.wiki "Game:List_of_Support_Cards" (Global cards only; Japanese-only titles omitted).
+# TITLE is the bracketed/subtitle text for R cards (e.g. Tracen Academy) and may be blank.
+# Known gap: R Speed cards are not yet in this file.
+SSR|Speed|Beyond This Shining Moment|Silence Suzuka
+SSR|Speed|Dream Big!|Tokai Teio
+SSR|Speed|Run(my)way|Gold City
+SSR|Speed|Eat Fast! Yum Fast!|Sakura Bakushin O
+SSR|Speed|Even the Littlest Bud|Nishino Flower
+SSR|Speed|Double Carrot Punch!|Biko Pegasus
+SSR|Speed|The Setting Sun and Rising Stars|Special Week
+SSR|Speed|Turbo Booooost!|Twin Turbo
+SSR|Speed|Fire at My Heels|Kitasan Black
+SSR|Speed|Princess Bride|Kawakami Princess
+SSR|Speed|Two Pieces|Narita Brian
+SSR|Speed|It's All Mine!|Sweep Tosho
+SSR|Speed|Hands Up, Crook!|Taiki Shuttle
+SSR|Speed|That Time I Became the Strongest|Gold Ship
+SSR|Speed|Magical Heroine|Zenno Rob Roy
+SSR|Speed|Party Formation|Mayano Top Gun
+SSR|Speed|Searching for Unseen Sights|Silence Suzuka
+SSR|Speed|Touching Sleeves Is Good Luck! ♪|Matikanefukukitaru
+SSR|Speed|My Way|Tosen Jordan
+SSR|Speed|Peachy Silhouette|Narita Top Road
+SSR|Speed|Mag!c Number|Air Shakur
+SSR|Speed|Cheer that Changed the World|Seeking the Pearl
+SSR|Speed|Q≠0|Agnes Tachyon
+SSR|Speed|Sentimental Flare ♪|Maruzensky
+SSR|Speed|Sunlit Angel ♪|Daitaku Helios
+SSR|Speed|Hopeful Petals Dancing in the Night|Mejiro Ardan
+SSR|Speed|U & Me|Mihono Bourbon
+SSR|Speed|Danke Schön|Eishin Flash
+SSR|Speed|Marvelous☆Chocolate Show|Marvelous Sunday
+SSR|Speed|The frontier|Jungle Pocket
+SSR|Speed|Seaside Bloom|Air Groove
+SSR|Speed|Hello my clover|Fine Motion
+SSR|Speed|Balliamo?|Gentildonna
+SSR|Speed|Devilish Whispers|Still in Love
+SSR|Speed|Operation: Escort|Symboli Kris S
+SSR|Speed|Unveiled Dream|Rhein Kraft
+SSR|Speed|Zirkus der Träume|Eishin Flash
+SSR|Speed|Let's Go Together!|Victoire Pisa
+SSR|Speed|As if Guided|Efforia
+SSR|Speed|silent night.log|Air Shakur
+SSR|Stamina|Breakaway Battleship|Gold Ship
+SSR|Stamina|Foolproof Plan|Seiun Sky
+SSR|Stamina|Split the Sky, White Lightning!|Tamamo Cross
+SSR|Stamina|Piece of Mind|Super Creek
+SSR|Stamina|Your Team Ace|Mejiro McQueen
+SSR|Stamina|Showered in Joy|Rice Shower
+SSR|Stamina|The Will to Overtake|Satono Diamond
+SSR|Stamina|Peak Sakura Season|Sakura Chiyono O
+SSR|Stamina|43, 8, 1|Nakayama Festa
+SSR|Stamina|Full-Blown Tantrum|Winning Ticket
+SSR|Stamina|Fugue of Fortune|Mihono Bourbon
+SSR|Stamina|Winning Dream|Silence Suzuka
+SSR|Stamina|The Whistling Arrow's Taunt|Narita Brian
+SSR|Stamina|My Solo Spun in Spiraling Runs|Manhattan Cafe
+SSR|Stamina|Leaping into the Unknown|Meisho Doto
+SSR|Stamina|Little by Little|Mejiro Bright
+SSR|Stamina|Enchaînement|Symboli Rudolf
+SSR|Stamina|"Rhodonite and the Dreamstone"|Zenno Rob Roy
+SSR|Stamina|It's on the House|Manhattan Cafe
+SSR|Stamina|Uchronia Architect|Biwa Hayahide
+SSR|Stamina|Moonlit Devil ♪|Mejiro Palmer
+SSR|Stamina|A Win Foreshadowed|Symboli Kris S
+SSR|Stamina|Don't Stop Anymore!|Sakura Laurel
+SSR|Stamina|Outrunning Misfortune|Special Week
+SSR|Stamina|Precious☆Moments|Admire Vega
+SSR|Stamina|Over the Ocean|Cheval Grand
+SSR|Stamina|Cocoon|Air Shakur
+SSR|Stamina|Tranquillo|Duramente
+SSR|Stamina|Rulership (Endless Game)|Rulership
+SSR|Power|Wild Rider|Vodka
+SSR|Power|Champion's Passion|El Condor Pasa
+SSR|Power|My Umadol Way! ☆|Smart Falcon
+SSR|Power|Get Lots of Hugs for Me|Oguri Cap
+SSR|Power|Fiery Discipline|Yaeno Muteki
+SSR|Power|Dreams Do Come True!|Winning Ticket
+SSR|Power|Happiness Just around the Bend|Rice Shower
+SSR|Power|Head-on Fight!|Bamboo Memory
+SSR|Power|Mini☆Vacation|Daiwa Scarlet
+SSR|Power|Tonight, We Waltz|King Halo
+SSR|Power|Regal Racers|Tokai Teio
+SSR|Power|Beware! Halloween Night!|Tamamo Cross
+SSR|Power|Make! Some! NOISE|Daitaku Helios
+SSR|Power|Dazzling Day in the Snow|Marvelous Sunday
+SSR|Power|Lucky Star in the Sky|Admire Vega
+SSR|Power|A Fan's Joy|Agnes Digital
+SSR|Power|Number 1 Outfit|Daiwa Scarlet
+SSR|Power|Go Go☆Princess!|Kawakami Princess
+SSR|Power|Sunny Passion ♪|Haru Urara
+SSR|Power|Tailwind to My Goals|Air Groove
+SSR|Power|Ah, Such Majesty|Daiichi Ruby
+SSR|Power|Glad Tidings|Narita Brian
+SSR|Power|From Icy Blues to Verdant Hues|Grass Wonder
+SSR|Power|Transform! Garçon Form!|Biko Pegasus
+SSR|Power|Welcome to Umayuru|Tanino Gimlet
+SSR|Power|Chill chill night*|Mayano Top Gun
+SSR|Power|Burning!!|Bamboo Memory
+SSR|Power|KNOCK 'EM DOWN!|Espoir City
+SSR|Power|COOL⇔CRAZY/Buddy|Symboli Kris S
+SSR|Power|Luz de ensueño|Buena Vista
+SSR|Power|Ballroom Tempest|Vodka
+SSR|Power|Smile Ever After|Gran Alegria
+SSR|Power|NEW TALES AWAIT|Gran Alegria
+SSR|Power|All-Out Brilliance|Tosen Jordan
+SSR|Power|Time of Departure|Mayano Top Gun
+SSR|Guts|The Brightest Star in Japan!|Special Week
+SSR|Guts|Fairest Fleur|Grass Wonder
+SSR|Guts|Watch My Star Fly!|Ines Fujin
+SSR|Guts|BNWinner!|Winning Ticket
+SSR|Guts|Urara's Day Off!|Haru Urara
+SSR|Guts|Go Ahead and Laugh|Mejiro Palmer
+SSR|Guts|Just Keep Going|Matikanetannhauser
+SSR|Guts|Who Wants the First Bite?|Hishi Akebono
+SSR|Guts|Winning Pitch|Mejiro Ryan
+SSR|Guts|Constellation of Stars|Twin Turbo
+SSR|Guts|Warm Heart, Soft Steps|Ikuno Dictus
+SSR|Guts|Dancing Light into the Night|Yukino Bijin
+SSR|Guts|Super! Sonic! Flower Power!|Sakura Bakushin O
+SSR|Guts|A MORE MARVELOUS WORLD! ☆|Marvelous Sunday
+SSR|Guts|Make These Feelings Reach You!|Bamboo Memory
+SSR|Guts|Twinkle in Your Eyes ∞|El Condor Pasa
+SSR|Guts|Take Hold of Our Dreams!|Special Week
+SSR|Guts|A Good Heart Blossoms to Its Fullest|Sakura Chiyono O
+SSR|Guts|TT Ignition!|Twin Turbo
+SSR|Guts|Onwards, Demon Queen Lackeys!|Shinko Windy
+SSR|Guts|Pious Flame, Heavens Scorcher|Yaeno Muteki
+SSR|Guts|To You|K.S.Miracle
+SSR|Guts|Unyielding resolve|Symboli Kris S
+SSR|Guts|Something Blue|Daiwa Scarlet
+SSR|Guts|Blast Off!|Blast Onepiece
+SSR|Guts|Cutest in Ur ♡|Curren Chan
+SSR|Guts|My Beloved Scenery|Silence Suzuka
+SSR|Guts|Inseparable|Daiichi Ruby
+SSR|Wit|Wave of Gratitude|Fine Motion
+SSR|Wit|7 More Centimeters|Air Shakur
+SSR|Wit|Hometown Cheers|Yukino Bijin
+SSR|Wit|My Thoughts, My Desires|Mejiro Dober
+SSR|Wit|Daring to Dream|Nice Nature
+SSR|Wit|Paint the Sky Red|Seiun Sky
+SSR|Wit|Our Resounding Steps|Biwa Hayahide
+SSR|Wit|The Ghost Finds Halloween Magic|Mihono Bourbon
+SSR|Wit|Cutie Pie with Shining Eyes|Curren Chan
+SSR|Wit|Strict Shopper|Narita Taishin
+SSR|Wit|Little Cupcakes, Big Emotions|Nishino Flower
+SSR|Wit|SPECIAL DREAMERS!!|Satono Diamond
+SSR|Wit|Escorte Étoile|Sirius Symboli
+SSR|Wit|Dear Mr. C.B.|Mr. C.B.
+SSR|Wit|Day I Dreamed Of|Rice Shower
+SSR|Wit|Machitan☆Adventure|Matikanetannhauser
+SSR|Wit|Trusting the Dice|Nakayama Festa
+SSR|Wit|Teio-Oo-Oo!!!|Tokai Teio
+SSR|Wit|Are you merry?|Air Groove
+SSR|Wit|Capricious Excellence|Sweep Tosho
+SSR|Wit|Fondente Smile|Hishi Akebono
+SSR|Wit|Radiant|Mejiro Ramonu
+SSR|Wit|Run Forth! Dash On! Ever Forward!|Oguri Cap
+SSR|Wit|All'alba vincerò!|T.M. Opera O
+SSR|Wit|Take Them Down!|Narita Taishin
+SSR|Wit|Lucky☆Summertime|Copano Rickey
+SSR|Wit|Rewarding Job|Symboli Kris S
+SSR|Wit|Innovator|Forever Young
+SSR|Wit|Blooming Buds|Daring Heart
+SSR|Pal|Tracen Reception|Tazuna Hayakawa
+SSR|Pal|Planned Perfection|Kashimoto Riko
+SSR|Pal|From the Ground Up|Light Hello
+SSR|Pal|This Might Sting!|Anshinzawa Sasami
+SSR|Pal|American Dream|Casino Drive
+SR|Speed|5:00 a.m.—Right on Schedule|Eishin Flash
+SR|Speed|Poolside High Tides|Narita Taishin
+SR|Speed|First-Rate Plan|King Halo
+SR|Speed|Lamplit Training of a Witch-to-Be|Sweep Tosho
+SR|Speed|///WARNING GATE///|Shinko Windy
+SR|Speed|Mud-Caked Compañero|El Condor Pasa
+SR|Speed|An Annoying Supervisor|Vodka
+SR|Speed|Cozy Cute Memory ♪|Curren Chan
+SR|Speed|A Clip to Keep Your Heart Warm|Aston Machan
+SR|Speed|Dead End: Blocking the Path|Jungle Pocket
+SR|Speed|Summer Evening Shower|Silence Suzuka
+SR|Speed|Time flies|Tosen Jordan
+SR|Stamina|Cute + Cute = ?|Mayano Top Gun
+SR|Stamina|My Solo Drawn to Raindrop Drums|Manhattan Cafe
+SR|Stamina|The Perfect Book for You|Zenno Rob Roy
+SR|Stamina|Turf as Nails|Tosen Jordan
+SR|Stamina|Hot Hearts and Cool Drinks|Mejiro Ryan
+SR|Stamina|Step! Smile! Wink!|Tokai Teio
+SR|Stamina|Mighty Fotografia|T.M. Opera O
+SR|Stamina|Your Laugh After School|Symboli Rudolf
+SR|Stamina|Golshi's House Specialty|Gold Ship
+SR|Power|Reach the Top!|Hishi Amazon
+SR|Power|Digital's Recharge Station|Agnes Digital
+SR|Power|Trial Initiation|Biwa Hayahide
+SR|Power|Pal-Assisted Training|Mihono Bourbon
+SR|Power|On and Off the Court|Mejiro Ryan
+SR|Power|Let's Get This Party Lit!|Daitaku Helios
+SR|Power|Lifting Your Spirits|Nishino Flower
+SR|Power|Laughing through the Mud|Inari One
+SR|Power|Grma, Ramen ♪|Fine Motion
+SR|Power|The Perfect Morning Greeting!|Sakura Bakushin O
+SR|Power|At the End of the Day|Special Week
+SR|Power|Stop, Prez!|Narita Top Road
+SR|Power|Ah, Wonderful Saccharinity|Agnes Tachyon
+SR|Power|Try a Sweet Swim Ring|Hishi Akebono
+SR|Power|The Splendid Aftertaste of Good Tea|Grass Wonder
+SR|Power|Daring Music|Daring Heart
+SR|Guts|Nothing Escapes the Vice Prez|Air Groove
+SR|Guts|City Girl 101|Yukino Bijin
+SR|Guts|Fighting for Fortune|Meisho Doto
+SR|Guts|It's Just Water|Nice Nature
+SR|Guts|Now Dat's What I Call Grilled Squid!|Tamamo Cross
+SR|Guts|The World's My Oyster|Seeking the Pearl
+SR|Guts|The Brightest Star Shines On|Sirius Symboli
+SR|Guts|Aim for the Brightest|Admire Vega
+SR|Guts|Almost... an Umadol?! ♡|Smart Falcon
+SR|Guts|I Love You... Dear Food|Oguri Cap
+SR|Guts|The 3rd MIRACLE|K.S.Miracle
+SR|Guts|Go, Go! Tsuyoshi!|Tsurumaru Tsuyoshi
+SR|Guts|Gentle and Sleek|Mejiro Dober
+SR|Guts|Gods of Luck Are Early to Rise|Copano Rickey
+SR|Guts|Cheers!|Tap Dance City
+SR|Guts|Fervent Yearning|Red Desire
+SR|Guts|Sushi-Go-Round!|Taiki Shuttle
+SR|Wit|Well, Look Who's Home|Fuji Kiseki
+SR|Wit|Nothing Hard Work Can't Solve!|Daiwa Scarlet
+SR|Wit|Experimental Studies on Subject A|Agnes Tachyon
+SR|Wit|A Marvelous ☆ Plan|Marvelous Sunday
+SR|Wit|Fate's Forecast|Matikanefukukitaru
+SR|Wit|Ignore the Stares|Mejiro Dober
+SR|Wit|Never Skip Warm-Ups|Ikuno Dictus
+SR|Wit|Messing Around|Nice Nature
+SR|Wit|You Earned It!|Ines Fujin
+SR|Wit|My Heart Will Go On|Mejiro Ardan
+SR|Wit|Reckless Witch Training|Sweep Tosho
+SR|Wit|Going for Gold|Gold City
+SR|Wit|Bobbing with the Waves|Seiun Sky
+SR|Wit|One Bomb Drive ♪|Maruzensky
+SR|Pal|Trainers' Teamwork|Kiryuin Aoi
+R|Stamina|Tracen Academy|Manhattan Cafe
+R|Stamina|Tracen Academy|Satono Diamond
+R|Stamina|Tracen Academy|Zenno Rob Roy
+R|Stamina|Tracen Academy|Sakura Chiyono O
+R|Stamina|Tracen Academy|Nakayama Festa
+R|Stamina|Tracen Academy|Tosen Jordan
+R|Stamina|Tracen Academy|Mejiro Bright
+R|Stamina|Tracen Academy|Symboli Kris S
+R|Stamina|Tracen Academy|Sakura Laurel
+R|Stamina|Tracen Academy|Hokko Tarumae
+R|Stamina|Tracen Academy|Sounds of Earth
+R|Stamina|Tracen Academy|Cheval Grand
+R|Stamina|Tracen Academy|Hishi Miracle
+R|Stamina|Tracen Academy|Curren Bouquetd'or
+R|Stamina|Tracen Academy|Fenomeno
+R|Stamina|Tracen Academy|Kiseki
+R|Stamina|Tracen Academy|Rulership
+R|Power|Tracen Academy|Oguri Cap
+R|Power|Tracen Academy|Vodka
+R|Power|Tracen Academy|El Condor Pasa
+R|Power|Tracen Academy|Hishi Amazon
+R|Power|Tracen Academy|Agnes Digital
+R|Power|Tracen Academy|Biwa Hayahide
+R|Power|Tracen Academy|Mihono Bourbon
+R|Power|Tracen Academy|Mejiro Ryan
+R|Power|Tracen Academy|Smart Falcon
+R|Power|Tracen Academy|Daitaku Helios
+R|Power|Tracen Academy|Yaeno Muteki
+R|Power|Tracen Academy|Bamboo Memory
+R|Power|Tracen Academy|Inari One
+R|Power|Tracen Academy|Admire Vega
+R|Power|Tracen Academy|Daiichi Ruby
+R|Power|Tracen Academy|Tanino Gimlet
+R|Power|Tracen Academy|Wonder Acute
+R|Power|Tracen Academy|Royce and Royce
+R|Power|Tracen Academy|Espoir City
+R|Power|Tracen Academy|Daring Heart
+R|Power|Tracen Academy|Gran Alegria
+R|Guts|Tracen Academy|Special Week
+R|Guts|Tracen Academy|Grass Wonder
+R|Guts|Tracen Academy|Winning Ticket
+R|Guts|Tracen Academy|Haru Urara
+R|Guts|Tracen Academy|Air Groove
+R|Guts|Tracen Academy|Yukino Bijin
+R|Guts|Tracen Academy|Ines Fujin
+R|Guts|Tracen Academy|Meisho Doto
+R|Guts|Tracen Academy|Nice Nature
+R|Guts|Tracen Academy|Mejiro Palmer
+R|Guts|Tracen Academy|Matikanetannhauser
+R|Guts|Tracen Academy|Seeking the Pearl
+R|Guts|Tracen Academy|Hishi Akebono
+R|Guts|Tracen Academy|Sirius Symboli
+R|Guts|Tracen Academy|K.S.Miracle
+R|Guts|Tracen Academy|Tsurumaru Tsuyoshi
+R|Guts|Tracen Academy|Yamanin Zephyr
+R|Guts|Tracen Academy|Copano Rickey
+R|Guts|Tracen Academy|Tap Dance City
+R|Guts|Tracen Academy|Verxina
+R|Guts|Tracen Academy|Vivlos
+R|Guts|Tracen Academy|Orfevre
+R|Guts|Tracen Academy|Rhein Kraft
+R|Guts|Tracen Academy|Blast Onepiece
+R|Guts|Tracen Academy|No Reason
+R|Guts|Tracen Academy|Buena Vista
+R|Guts|Tracen Academy|Transcend
+R|Guts|Tracen Academy|Stay Gold
+R|Guts|Tracen Academy|Red Desire
+R|Guts|Tracen Academy|Samson Big
+R|Wit|Tracen Academy|Symboli Rudolf
+R|Wit|Tracen Academy|Daiwa Scarlet
+R|Wit|Tracen Academy|Fine Motion
+R|Wit|Tracen Academy|Agnes Tachyon
+R|Wit|Tracen Academy|Air Shakur
+R|Wit|Tracen Academy|Marvelous Sunday
+R|Wit|Tracen Academy|Matikanefukukitaru
+R|Wit|Tracen Academy|Mejiro Dober
+R|Wit|Tracen Academy|Fuji Kiseki
+R|Wit|Tracen Academy|Ikuno Dictus
+R|Wit|Tracen Academy|Mejiro Ardan
+R|Wit|Tracen Academy|Curren Chan
+R|Wit|Tracen Academy|Mr. C.B.
+R|Wit|Tracen Academy|Mejiro Ramonu
+R|Wit|Tracen Academy|North Flight
+R|Wit|Tracen Academy|Neo Universe
+R|Wit|Tracen Academy|Dantsu Flame
+R|Wit|Tracen Academy|Cesario
+R|Wit|Tracen Academy|Daring Tact
+R|Wit|Tracen Academy|Lucky Lilac
+R|Wit|Tracen Academy|Air Messiah
+R|Wit|Tracen Academy|Win Variation
+R|Wit|Tracen Academy|Chrono Genesis
+R|Wit|Tracen Academy|Durandal
+R|Wit|Tracen Academy|Forever Young
+R|Pal|Tracen Academy|Tazuna Hayakawa
+R|Pal|Tracen Academy|Kiryuin Aoi
+R|Pal|Tracen Academy|Kashimoto Riko
+R|Pal|Acupuncturist|Anshinzawa Sasami
+R|Pal|Event Producer|Light Hello
+R|Pal||Satake Mei
+R|Pal||Tsurugi Ryoka
+R|Pal|Tracen Academy|Director Akikawa
+R|Pal||Tucker Bryne
+R|Pal||Kiyoko Hoshina
+R|Pal||Casino Drive
+R|Pal||Azuma
