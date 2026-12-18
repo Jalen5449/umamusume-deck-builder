@@ -88,7 +88,12 @@ input[type="search"] { flex: 1 1 240px; }
 .card.band-pal { background: linear-gradient(var(--surface), var(--surface)) padding-box, linear-gradient(to bottom, #d4487a1a, transparent 40%) border-box; }
 .card .wiki { font-size: .8rem; color: var(--accent); margin-top: auto; padding-top: .3rem; }
 .settings { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
-.settings select { font: inherit; padding: .4rem .5rem; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); }
+.settings select, .settings-grid select { font: inherit; padding: .4rem .5rem; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); }
+.settings-panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .75rem 1rem; margin-bottom: 1rem; }
+.settings-panel summary { cursor: pointer; font-weight: 600; }
+.settings-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .6rem; margin: .75rem 0; }
+.settings-grid label { display: flex; flex-direction: column; gap: .25rem; font-size: .85rem; color: var(--muted); }
+.settings-grid select { color: var(--ink); width: 100%; }
 .card h3 { margin: .2rem 0 0; overflow-wrap: anywhere; }
 .card p { margin: 0; }
 .card-head { display: flex; gap: .35rem; align-items: center; flex-wrap: wrap; }

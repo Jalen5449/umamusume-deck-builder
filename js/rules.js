@@ -32,7 +32,17 @@
     "End Closer": ["Guts"],
   };
 
-  // settings: { raceType, style } (either may be empty)
+  const SCENARIOS = ["Grandmasters", "Trackblazers", "Unity Cup", "URA Finals", "Grand Concert"];
+  const SUB_STATS = [
+    "None", "Friendship Bonus", "Mood Effect", "Speed Bonus", "Stamina Bonus", "Power Bonus",
+    "Guts Bonus", "Wit Bonus", "Training Effectiveness", "Initial Speed", "Initial Stamina",
+    "Initial Power", "Initial Guts", "Initial Wit", "Initial Friendship Gauge", "Race Bonus",
+    "Fan Bonus", "Hint Levels", "Hint Frequency", "Specialty Priority",
+  ];
+  // Sub stats this site can count from the deck. Others are listed as "not modeled yet".
+  const MODELED_SUB_STATS = /^(Friendship Bonus|(Speed|Stamina|Power|Guts|Wit) Bonus|Initial (Speed|Stamina|Power|Guts|Wit))$/;
+
+  // settings: { raceType, style, scenario, mood, subStats: [..] } (any may be empty)
   function analyzeDeck(cards, settings = {}) {
     const deck = cards.filter(Boolean).slice(0, DECK_SIZE);
     const typeCounts = {};
@@ -85,9 +95,24 @@
       notes.push(`Deck has ${deck.length} of ${DECK_SIZE} cards.`);
     }
 
+    const subStatLines = [];
+    const chosen = [...new Set((settings.subStats || []).filter((s) => s && s !== "None"))];
+    for (const s of chosen) {
+      if (!MODELED_SUB_STATS.test(s)) {
+        subStatLines.push(`${s}: not modeled yet`);
+      } else if (s === "Friendship Bonus") {
+        subStatLines.push(`${s}: ${typeCounts[FRIEND_TYPE]} Pal cards in deck`);
+      } else {
+        const t = s.replace(/^Initial /, "").replace(/ Bonus$/, "");
+        subStatLines.push(`${s}: ${typeCounts[t]} ${t} cards in deck`);
+      }
+    }
+    if (settings.scenario) notes.push(`Scenario ${settings.scenario} is saved but not in the calculation yet.`);
+    if (settings.mood) notes.push(`Average mood ${settings.mood > 0 ? "+" : ""}${settings.mood}% is saved but not in the calculation yet.`);
+
     const power = deck.reduce((sum, c) => sum + (RARITY_WEIGHT[c.rarity] || 0), 0);
 
-    return { deck, typeCounts, buffs, debuffs, notes, power };
+    return { deck, typeCounts, buffs, debuffs, notes, power, subStatLines };
   }
 
   global.UmaRules = {
@@ -98,6 +123,8 @@
     RARITY_WEIGHT,
     RACE_TYPES,
     RUNNING_STYLES,
+    SCENARIOS,
+    SUB_STATS,
     analyzeDeck,
   };
 })(window);

@@ -44,6 +44,21 @@
           <button id="deck-clear" class="btn ghost" type="button">Clear deck</button>
         </div>
       </div>
+
+      <details class="settings-panel" open>
+        <summary>Training settings</summary>
+        <div class="settings-grid">
+          <label>Scenario <select id="setting-scenario"></select></label>
+          <label>Average mood <select id="setting-mood"></select></label>
+          <label>Sub stat 1 <select id="setting-sub0" aria-label="Sub stat 1"></select></label>
+          <label>Sub stat 2 <select id="setting-sub1" aria-label="Sub stat 2"></select></label>
+          <label>Sub stat 3 <select id="setting-sub2" aria-label="Sub stat 3"></select></label>
+        </div>
+        <p class="muted small">Scenario and mood are saved for later. They aren't in the calculation yet. Some sub stats aren't modeled either, and the list says so.</p>
+        <h3>Sub stat effects</h3>
+        <ul id="substat-list" class="effects"></ul>
+      </details>
+
       <div id="deck-slots" class="slots"></div>
 
       <div class="analysis">

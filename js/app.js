@@ -1,5 +1,6 @@
 (function () {
-  const { TRAINING_TYPES, FRIEND_TYPE, DECK_SIZE, RACE_TYPES, RUNNING_STYLES, analyzeDeck } = window.UmaRules;
+  const { TRAINING_TYPES, FRIEND_TYPE, DECK_SIZE, RACE_TYPES, RUNNING_STYLES, SCENARIOS, SUB_STATS, analyzeDeck } = window.UmaRules;
+  const SUB_STAT_SLOTS = 3;
   const TYPES = [...TRAINING_TYPES, FRIEND_TYPE];
   const DECK_KEY = "uma-deck-v1";
   const COLLECTION_KEY = "uma-collection-v1";
@@ -20,7 +21,9 @@
   let byId = new Map();
   let deckIds = loadJSON(DECK_KEY, []);
   let ownedIds = new Set(loadJSON(COLLECTION_KEY, []));
-  let settings = loadJSON(SETTINGS_KEY, { raceType: "", style: "" });
+  const DEFAULT_SETTINGS = { raceType: "", style: "", scenario: "", mood: 0, subStats: ["None", "None", "None"] };
+  let settings = { ...DEFAULT_SETTINGS, ...loadJSON(SETTINGS_KEY, {}) };
+  settings.subStats = Array.from({ length: SUB_STAT_SLOTS }, (_, i) => (settings.subStats || [])[i] || "None");
 
   function loadJSON(key, fallback) {
     try {
@@ -154,6 +157,7 @@
       })
     );
 
+    fillList("substat-list", result.subStatLines, "No sub stats chosen.", "buff");
     fillList("buffs", result.buffs, "No buffs yet. Use 2 or more cards of one type.", "buff");
     fillList("debuffs", result.debuffs, "No debuffs.", "debuff");
     $("deck-power").textContent = result.power ? `Deck power estimate: ${result.power}` : "";
@@ -167,9 +171,18 @@
     );
   }
 
-  ["setting-race", "setting-style"].forEach((id) =>
-    $(id).addEventListener("change", () => {
-      settings = { raceType: $("setting-race").value, style: $("setting-style").value };
+  function readSettings() {
+    return {
+      raceType: $("setting-race").value,
+      style: $("setting-style").value,
+      scenario: $("setting-scenario").value,
+      mood: Number($("setting-mood").value) || 0,
+      subStats: Array.from({ length: SUB_STAT_SLOTS }, (_, i) => $("setting-sub" + i).value || "None"),
+    };
+  }
+  document.querySelectorAll("#panel-deck select").forEach((sel) =>
+    sel.addEventListener("change", () => {
+      settings = readSettings();
       saveJSON(SETTINGS_KEY, settings);
       renderDeck();
     })
@@ -301,8 +314,15 @@
     fillSelect($("filter-type"), TYPES, "All types");
     fillSelect($("setting-race"), Object.keys(RACE_TYPES), "No race type");
     fillSelect($("setting-style"), Object.keys(RUNNING_STYLES), "No running style");
-    $("setting-race").value = settings.raceType || "";
-    $("setting-style").value = settings.style || "";
+    fillSelect($("setting-scenario"), SCENARIOS, "No scenario");
+    const moodSel = $("setting-mood");
+    for (let m = -20; m <= 20; m += 5) moodSel.append(el("option", { value: m }, `Mood ${m > 0 ? "+" : ""}${m}%`));
+    for (let i = 0; i < SUB_STAT_SLOTS; i++) fillSelect($("setting-sub" + i), SUB_STATS, "None");
+    $("setting-race").value = settings.raceType;
+    $("setting-style").value = settings.style;
+    $("setting-scenario").value = settings.scenario;
+    moodSel.value = String(settings.mood);
+    settings.subStats.forEach((s, i) => ($("setting-sub" + i).value = s));
     deckIds = deckIds.filter((id) => byId.has(id));
     ownedIds = new Set([...ownedIds].filter((id) => byId.has(id)));
     $("roster-note").textContent = `Roster: ${cards.length} Global cards.`;
