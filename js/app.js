@@ -1,8 +1,9 @@
 (function () {
-  const { TRAINING_TYPES, FRIEND_TYPE, DECK_SIZE, analyzeDeck } = window.UmaRules;
+  const { TRAINING_TYPES, FRIEND_TYPE, DECK_SIZE, RACE_TYPES, RUNNING_STYLES, analyzeDeck } = window.UmaRules;
   const TYPES = [...TRAINING_TYPES, FRIEND_TYPE];
   const DECK_KEY = "uma-deck-v1";
   const COLLECTION_KEY = "uma-collection-v1";
+  const SETTINGS_KEY = "uma-settings-v1";
 
   const $ = (id) => document.getElementById(id);
   const el = (tag, attrs = {}, text) => {
@@ -19,6 +20,7 @@
   let byId = new Map();
   let deckIds = loadJSON(DECK_KEY, []);
   let ownedIds = new Set(loadJSON(COLLECTION_KEY, []));
+  let settings = loadJSON(SETTINGS_KEY, { raceType: "", style: "" });
 
   function loadJSON(key, fallback) {
     try {
@@ -52,14 +54,22 @@
     values.forEach((v) => select.append(el("option", { value: v }, v)));
   }
 
+  function wikiSearchUrl(card) {
+    // The wiki's card pages are named inconsistently, so link to its search instead.
+    const q = encodeURIComponent(card.title ? `${card.title} ${card.character}` : card.character);
+    return `https://umamusu.wiki/index.php?search=${q}`;
+  }
+
   function cardTile(card, { showAdd }) {
-    const tile = el("article", { class: "card rarity-" + card.rarity.toLowerCase() });
+    const tile = el("article", { class: "card rarity-" + card.rarity.toLowerCase() + " band-" + card.type.toLowerCase() });
     const head = el("div", { class: "card-head" });
     head.append(el("span", { class: "badge" }, card.rarity), el("span", { class: "type type-" + card.type.toLowerCase() }, card.type));
     if (ownedIds.has(card.id)) head.append(el("span", { class: "owned" }, "Owned"));
     tile.append(head);
     tile.append(el("h3", {}, card.title || card.character));
     tile.append(el("p", { class: "char" }, card.character));
+    const wiki = el("a", { class: "wiki", href: wikiSearchUrl(card), target: "_blank", rel: "noopener" }, "Find on wiki ↗");
+    tile.append(wiki);
 
     if (card.stats) {
       const dl = el("dl", { class: "stats" });
@@ -118,7 +128,7 @@
 
   function renderDeck() {
     const picked = deckIds.map((id) => byId.get(id)).filter(Boolean);
-    const result = analyzeDeck(picked);
+    const result = analyzeDeck(picked, settings);
 
     const slots = $("deck-slots");
     slots.replaceChildren();
@@ -156,6 +166,14 @@
       ...(items.length ? items : [emptyText]).map((text) => el("li", { class: items.length ? cls : "muted" }, text))
     );
   }
+
+  ["setting-race", "setting-style"].forEach((id) =>
+    $(id).addEventListener("change", () => {
+      settings = { raceType: $("setting-race").value, style: $("setting-style").value };
+      saveJSON(SETTINGS_KEY, settings);
+      renderDeck();
+    })
+  );
 
   $("deck-clear").addEventListener("click", () => {
     deckIds = [];
@@ -281,6 +299,10 @@
     byId = new Map(cards.map((c) => [c.id, c]));
     fillSelect($("filter-rarity"), ["SSR", "SR", "R"], "All rarities");
     fillSelect($("filter-type"), TYPES, "All types");
+    fillSelect($("setting-race"), Object.keys(RACE_TYPES), "No race type");
+    fillSelect($("setting-style"), Object.keys(RUNNING_STYLES), "No running style");
+    $("setting-race").value = settings.raceType || "";
+    $("setting-style").value = settings.style || "";
     deckIds = deckIds.filter((id) => byId.has(id));
     ownedIds = new Set([...ownedIds].filter((id) => byId.has(id)));
     $("roster-note").textContent = `Roster: ${cards.length} Global cards.`;

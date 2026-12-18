@@ -80,6 +80,15 @@ input[type="search"] { flex: 1 1 240px; }
 .card.rarity-ssr { border-top-color: var(--ssr); }
 .card.rarity-sr { border-top-color: var(--sr); }
 .card.rarity-r { border-top-color: var(--r); }
+.card.band-speed { background: linear-gradient(var(--surface), var(--surface)) padding-box, linear-gradient(to bottom, #1f73b71a, transparent 40%) border-box; }
+.card.band-stamina { background: linear-gradient(var(--surface), var(--surface)) padding-box, linear-gradient(to bottom, #c0392b1a, transparent 40%) border-box; }
+.card.band-power { background: linear-gradient(var(--surface), var(--surface)) padding-box, linear-gradient(to bottom, #d6891a1a, transparent 40%) border-box; }
+.card.band-guts { background: linear-gradient(var(--surface), var(--surface)) padding-box, linear-gradient(to bottom, #8e44ad1a, transparent 40%) border-box; }
+.card.band-wit { background: linear-gradient(var(--surface), var(--surface)) padding-box, linear-gradient(to bottom, #16a0851a, transparent 40%) border-box; }
+.card.band-pal { background: linear-gradient(var(--surface), var(--surface)) padding-box, linear-gradient(to bottom, #d4487a1a, transparent 40%) border-box; }
+.card .wiki { font-size: .8rem; color: var(--accent); margin-top: auto; padding-top: .3rem; }
+.settings { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.settings select { font: inherit; padding: .4rem .5rem; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); }
 .card h3 { margin: .2rem 0 0; overflow-wrap: anywhere; }
 .card p { margin: 0; }
 .card-head { display: flex; gap: .35rem; align-items: center; flex-wrap: wrap; }

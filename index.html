@@ -38,7 +38,11 @@
     <section id="panel-deck" class="panel" hidden>
       <div class="deck-head">
         <h2>Your deck <span class="muted">(up to 6)</span></h2>
-        <button id="deck-clear" class="btn ghost" type="button">Clear deck</button>
+        <div class="settings">
+          <select id="setting-race" aria-label="Race type"></select>
+          <select id="setting-style" aria-label="Running style"></select>
+          <button id="deck-clear" class="btn ghost" type="button">Clear deck</button>
+        </div>
       </div>
       <div id="deck-slots" class="slots"></div>
 
@@ -58,7 +62,7 @@
           <ul id="debuffs" class="effects"></ul>
         </div>
       </div>
-      <p class="muted small">Buffs and debuffs use simplified rules in <code>js/rules.js</code>. Adjust them to match your game version.</p>
+      <p class="muted small">Race type and running style set which training types are priorities. Buffs and debuffs use simplified rules in <code>js/rules.js</code>. Adjust them to match your game version.</p>
     </section>
 
     <!-- Collection -->

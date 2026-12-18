@@ -17,7 +17,23 @@
   // Rough strength weight per rarity, used for the "deck power" estimate.
   const RARITY_WEIGHT = { SSR: 3, SR: 2, R: 1 };
 
-  function analyzeDeck(cards) {
+  // Placeholder priorities. Which training types matter most for each setting.
+  // Replace these with your own numbers once you have decided on them.
+  const RACE_TYPES = {
+    Sprint: ["Speed", "Power"],
+    Mile: ["Speed", "Power", "Guts"],
+    Medium: ["Speed", "Stamina", "Power"],
+    Long: ["Stamina", "Guts", "Wit"],
+  };
+  const RUNNING_STYLES = {
+    "Front Runner": ["Wit"],
+    "Pace Chaser": ["Power"],
+    "Late Surger": ["Speed"],
+    "End Closer": ["Guts"],
+  };
+
+  // settings: { raceType, style } (either may be empty)
+  function analyzeDeck(cards, settings = {}) {
     const deck = cards.filter(Boolean).slice(0, DECK_SIZE);
     const typeCounts = {};
     [...TRAINING_TYPES, FRIEND_TYPE].forEach((t) => (typeCounts[t] = 0));
@@ -26,6 +42,19 @@
     const buffs = [];
     const debuffs = [];
     const notes = [];
+
+    const priority = [...new Set([...(RACE_TYPES[settings.raceType] || []), ...(RUNNING_STYLES[settings.style] || [])])];
+    if (settings.raceType || settings.style) {
+      const label = [settings.raceType, settings.style].filter(Boolean).join(", ");
+      notes.push(`Priorities for ${label}: ${priority.join(", ") || "none"}.`);
+    }
+    for (const t of priority) {
+      if (typeCounts[t] === 0) {
+        debuffs.push(`Priority ${t} has no card in the deck`);
+      } else if (typeCounts[t] >= 2) {
+        buffs.push(`Priority ${t} training: extra boost from ${typeCounts[t]} ${t} cards`);
+      }
+    }
 
     for (const t of TRAINING_TYPES) {
       const n = typeCounts[t];
@@ -61,5 +90,14 @@
     return { deck, typeCounts, buffs, debuffs, notes, power };
   }
 
-  global.UmaRules = { TRAINING_TYPES, FRIEND_TYPE, DECK_SIZE, TYPE_BONUS, RARITY_WEIGHT, analyzeDeck };
+  global.UmaRules = {
+    TRAINING_TYPES,
+    FRIEND_TYPE,
+    DECK_SIZE,
+    TYPE_BONUS,
+    RARITY_WEIGHT,
+    RACE_TYPES,
+    RUNNING_STYLES,
+    analyzeDeck,
+  };
 })(window);
